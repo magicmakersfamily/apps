@@ -2506,7 +2506,7 @@
     $('b-sound').textContent = box.sfxOn ? '🔊' : '🔇';
     if (!box.sfxOn && window.speechSynthesis) window.speechSynthesis.cancel();
   });
-  document.addEventListener('visibilitychange', function () { if (box.ctx) { if (document.hidden) box.ctx.suspend(); else box.ctx.resume(); } });
+  document.addEventListener('visibilitychange', function () { if (box.ctx) { if (document.hidden) box.ctx.suspend(); else { const r = box.ctx.resume(); if (r && r.catch) r.catch(function () { /* the next tap resumes it */ }); } } });
 
   // ------------------------------------------------------------------ resize + main loop
   function resize() {

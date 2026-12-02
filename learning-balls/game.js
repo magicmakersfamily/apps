@@ -765,11 +765,29 @@
     });
     return out;
   }
+  // iPhone/iPad: speech only works after a first speak() inside a tap, so the first tap anywhere speaks a silent
+  // space. Speaking straight after cancel() can be dropped (iOS and Chrome), so a busy voice is cancelled first and
+  // the new words follow a moment later; resume() unsticks an iOS voice left paused by locking the screen.
+  let voicePrimed = false;
+  function primeVoice() {
+    if (voicePrimed || !window.speechSynthesis) return;
+    voicePrimed = true;
+    try { const u = new SpeechSynthesisUtterance(' '); u.volume = 0; window.speechSynthesis.speak(u); } catch (e) { /* the voice is optional */ }
+  }
+  ['touchend', 'click', 'keydown'].forEach(function (t) { document.addEventListener(t, primeVoice, { capture: true, passive: true }); });
+  let sayTimer = null;
   function say(parts) {
     if (!S.voice || !box.sfxOn || !window.speechSynthesis) return;
     if (typeof parts === 'string') parts = [{ text: parts }];
+    const ss = window.speechSynthesis;
+    clearTimeout(sayTimer);
+    let busy = false;
+    try { busy = ss.speaking || ss.pending; if (busy) ss.cancel(); if (ss.paused) ss.resume(); } catch (e) { /* the voice is optional */ }
+    if (busy) { sayTimer = setTimeout(function () { speakNow(parts); }, 150); return; }
+    speakNow(parts);
+  }
+  function speakNow(parts) {
     try {
-      window.speechSynthesis.cancel();
       let chars = 0;
       mergeParts(parts).forEach(function (p) {
         let lang = p.lang || 'en-US', text = p.text, v = voiceFor(lang);
@@ -2488,7 +2506,7 @@
   }
   function showMenu() {
     mode = 'menu'; music.stop(); clearInterval(countTimer); $('count').textContent = '';
-    if (window.speechSynthesis) window.speechSynthesis.cancel();
+    clearTimeout(sayTimer); if (window.speechSynthesis) window.speechSynthesis.cancel();
     $('hud').classList.add('hide'); $('win').classList.add('hide'); $('menu').classList.remove('hide');
     renderCourses(); renderMenuChips();
     flushSoon(0);
@@ -2504,7 +2522,7 @@
   $('b-sound').addEventListener('click', function () {
     box.unlock(); box.setSfx(!box.sfxOn);
     $('b-sound').textContent = box.sfxOn ? '🔊' : '🔇';
-    if (!box.sfxOn && window.speechSynthesis) window.speechSynthesis.cancel();
+    if (!box.sfxOn) { clearTimeout(sayTimer); if (window.speechSynthesis) window.speechSynthesis.cancel(); }
   });
   document.addEventListener('visibilitychange', function () { if (box.ctx) { if (document.hidden) box.ctx.suspend(); else { const r = box.ctx.resume(); if (r && r.catch) r.catch(function () { /* the next tap resumes it */ }); } } });
 

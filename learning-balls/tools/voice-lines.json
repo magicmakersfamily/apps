@@ -1,0 +1,3434 @@
+[
+ {
+  "key": "en-US|123 Speedway! Roll under the right answer!",
+  "lang": "en-US",
+  "text": "123 Speedway! Roll under the right answer!",
+  "render": "One two three Speedway! Roll under the right answer!"
+ },
+ {
+  "key": "en-US|123 Speedway! Tap again to play.",
+  "lang": "en-US",
+  "text": "123 Speedway! Tap again to play.",
+  "render": "One two three Speedway! Tap again to play."
+ },
+ {
+  "key": "en-US|a",
+  "lang": "en-US",
+  "text": "a",
+  "render": "a"
+ },
+ {
+  "key": "en-US|a!",
+  "lang": "en-US",
+  "text": "a!",
+  "render": "a!"
+ },
+ {
+  "key": "en-US|abc Candy Lane! Roll under the right answer!",
+  "lang": "en-US",
+  "text": "abc Candy Lane! Roll under the right answer!",
+  "render": "[[char LTRL]]abc[[char NORM]] Candy Lane! Roll under the right answer!"
+ },
+ {
+  "key": "en-US|abc Candy Lane! Tap again to play.",
+  "lang": "en-US",
+  "text": "abc Candy Lane! Tap again to play.",
+  "render": "[[char LTRL]]abc[[char NORM]] Candy Lane! Tap again to play."
+ },
+ {
+  "key": "en-US|ABC Raceway! Roll under the right answer!",
+  "lang": "en-US",
+  "text": "ABC Raceway! Roll under the right answer!",
+  "render": "[[char LTRL]]abc[[char NORM]] Raceway! Roll under the right answer!"
+ },
+ {
+  "key": "en-US|ABC Raceway! Tap again to play.",
+  "lang": "en-US",
+  "text": "ABC Raceway! Tap again to play.",
+  "render": "[[char LTRL]]abc[[char NORM]] Raceway! Tap again to play."
+ },
+ {
+  "key": "en-US|ABC Shuffle! Roll under the right answer!",
+  "lang": "en-US",
+  "text": "ABC Shuffle! Roll under the right answer!",
+  "render": "[[char LTRL]]abc[[char NORM]] Shuffle! Roll under the right answer!"
+ },
+ {
+  "key": "en-US|ABC Shuffle! Tap again to play.",
+  "lang": "en-US",
+  "text": "ABC Shuffle! Tap again to play.",
+  "render": "[[char LTRL]]abc[[char NORM]] Shuffle! Tap again to play."
+ },
+ {
+  "key": "en-US|aitch",
+  "lang": "en-US",
+  "text": "aitch",
+  "render": "[[char LTRL]]h[[char NORM]]"
+ },
+ {
+  "key": "en-US|aitch!",
+  "lang": "en-US",
+  "text": "aitch!",
+  "render": "[[char LTRL]]h[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Amazing!",
+  "lang": "en-US",
+  "text": "Amazing!",
+  "render": "Amazing!"
+ },
+ {
+  "key": "en-US|and",
+  "lang": "en-US",
+  "text": "and",
+  "render": "and"
+ },
+ {
+  "key": "en-US|and!",
+  "lang": "en-US",
+  "text": "and!",
+  "render": "and!"
+ },
+ {
+  "key": "en-US|are",
+  "lang": "en-US",
+  "text": "are",
+  "render": "[[char LTRL]]r[[char NORM]]"
+ },
+ {
+  "key": "en-US|are!",
+  "lang": "en-US",
+  "text": "are!",
+  "render": "[[char LTRL]]r[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Awesome!",
+  "lang": "en-US",
+  "text": "Awesome!",
+  "render": "Awesome!"
+ },
+ {
+  "key": "en-US|ay",
+  "lang": "en-US",
+  "text": "ay",
+  "render": "[[char LTRL]]a[[char NORM]]"
+ },
+ {
+  "key": "en-US|ay!",
+  "lang": "en-US",
+  "text": "ay!",
+  "render": "[[char LTRL]]a[[char NORM]]!"
+ },
+ {
+  "key": "en-US|bee",
+  "lang": "en-US",
+  "text": "bee",
+  "render": "[[char LTRL]]b[[char NORM]]"
+ },
+ {
+  "key": "en-US|bee!",
+  "lang": "en-US",
+  "text": "bee!",
+  "render": "[[char LTRL]]b[[char NORM]]!"
+ },
+ {
+  "key": "en-US|big",
+  "lang": "en-US",
+  "text": "big",
+  "render": "big"
+ },
+ {
+  "key": "en-US|Big & Little! Roll under the right answer!",
+  "lang": "en-US",
+  "text": "Big & Little! Roll under the right answer!",
+  "render": "Big and Little! Roll under the right answer!"
+ },
+ {
+  "key": "en-US|Big & Little! Tap again to play.",
+  "lang": "en-US",
+  "text": "Big & Little! Tap again to play.",
+  "render": "Big and Little! Tap again to play."
+ },
+ {
+  "key": "en-US|Big aitch, little aitch!",
+  "lang": "en-US",
+  "text": "Big aitch, little aitch!",
+  "render": "Big [[char LTRL]]h[[char NORM]], little [[char LTRL]]h[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big aitch! Find little aitch!",
+  "lang": "en-US",
+  "text": "Big aitch! Find little aitch!",
+  "render": "Big [[char LTRL]]h[[char NORM]]! Find little [[char LTRL]]h[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big are, little are!",
+  "lang": "en-US",
+  "text": "Big are, little are!",
+  "render": "Big [[char LTRL]]r[[char NORM]], little [[char LTRL]]r[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big are! Find little are!",
+  "lang": "en-US",
+  "text": "Big are! Find little are!",
+  "render": "Big [[char LTRL]]r[[char NORM]]! Find little [[char LTRL]]r[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big ay, little ay!",
+  "lang": "en-US",
+  "text": "Big ay, little ay!",
+  "render": "Big [[char LTRL]]a[[char NORM]], little [[char LTRL]]a[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big ay! Find little ay!",
+  "lang": "en-US",
+  "text": "Big ay! Find little ay!",
+  "render": "Big [[char LTRL]]a[[char NORM]]! Find little [[char LTRL]]a[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big bee, little bee!",
+  "lang": "en-US",
+  "text": "Big bee, little bee!",
+  "render": "Big [[char LTRL]]b[[char NORM]], little [[char LTRL]]b[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big bee! Find little bee!",
+  "lang": "en-US",
+  "text": "Big bee! Find little bee!",
+  "render": "Big [[char LTRL]]b[[char NORM]]! Find little [[char LTRL]]b[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big cue, little cue!",
+  "lang": "en-US",
+  "text": "Big cue, little cue!",
+  "render": "Big [[char LTRL]]q[[char NORM]], little [[char LTRL]]q[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big cue! Find little cue!",
+  "lang": "en-US",
+  "text": "Big cue! Find little cue!",
+  "render": "Big [[char LTRL]]q[[char NORM]]! Find little [[char LTRL]]q[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big dee, little dee!",
+  "lang": "en-US",
+  "text": "Big dee, little dee!",
+  "render": "Big [[char LTRL]]d[[char NORM]], little [[char LTRL]]d[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big dee! Find little dee!",
+  "lang": "en-US",
+  "text": "Big dee! Find little dee!",
+  "render": "Big [[char LTRL]]d[[char NORM]]! Find little [[char LTRL]]d[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big double you, little double you!",
+  "lang": "en-US",
+  "text": "Big double you, little double you!",
+  "render": "Big [[char LTRL]]w[[char NORM]], little [[char LTRL]]w[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big double you! Find little double you!",
+  "lang": "en-US",
+  "text": "Big double you! Find little double you!",
+  "render": "Big [[char LTRL]]w[[char NORM]]! Find little [[char LTRL]]w[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big ee, little ee!",
+  "lang": "en-US",
+  "text": "Big ee, little ee!",
+  "render": "Big [[char LTRL]]e[[char NORM]], little [[char LTRL]]e[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big ee! Find little ee!",
+  "lang": "en-US",
+  "text": "Big ee! Find little ee!",
+  "render": "Big [[char LTRL]]e[[char NORM]]! Find little [[char LTRL]]e[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big eff, little eff!",
+  "lang": "en-US",
+  "text": "Big eff, little eff!",
+  "render": "Big [[char LTRL]]f[[char NORM]], little [[char LTRL]]f[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big eff! Find little eff!",
+  "lang": "en-US",
+  "text": "Big eff! Find little eff!",
+  "render": "Big [[char LTRL]]f[[char NORM]]! Find little [[char LTRL]]f[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big el, little el!",
+  "lang": "en-US",
+  "text": "Big el, little el!",
+  "render": "Big [[char LTRL]]l[[char NORM]], little [[char LTRL]]l[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big el! Find little el!",
+  "lang": "en-US",
+  "text": "Big el! Find little el!",
+  "render": "Big [[char LTRL]]l[[char NORM]]! Find little [[char LTRL]]l[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big em, little em!",
+  "lang": "en-US",
+  "text": "Big em, little em!",
+  "render": "Big [[char LTRL]]m[[char NORM]], little [[char LTRL]]m[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big em! Find little em!",
+  "lang": "en-US",
+  "text": "Big em! Find little em!",
+  "render": "Big [[char LTRL]]m[[char NORM]]! Find little [[char LTRL]]m[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big en, little en!",
+  "lang": "en-US",
+  "text": "Big en, little en!",
+  "render": "Big [[char LTRL]]n[[char NORM]], little [[char LTRL]]n[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big en! Find little en!",
+  "lang": "en-US",
+  "text": "Big en! Find little en!",
+  "render": "Big [[char LTRL]]n[[char NORM]]! Find little [[char LTRL]]n[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big ess, little ess!",
+  "lang": "en-US",
+  "text": "Big ess, little ess!",
+  "render": "Big [[char LTRL]]s[[char NORM]], little [[char LTRL]]s[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big ess! Find little ess!",
+  "lang": "en-US",
+  "text": "Big ess! Find little ess!",
+  "render": "Big [[char LTRL]]s[[char NORM]]! Find little [[char LTRL]]s[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big ex, little ex!",
+  "lang": "en-US",
+  "text": "Big ex, little ex!",
+  "render": "Big [[char LTRL]]x[[char NORM]], little [[char LTRL]]x[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big ex! Find little ex!",
+  "lang": "en-US",
+  "text": "Big ex! Find little ex!",
+  "render": "Big [[char LTRL]]x[[char NORM]]! Find little [[char LTRL]]x[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big eye, little eye!",
+  "lang": "en-US",
+  "text": "Big eye, little eye!",
+  "render": "Big [[char LTRL]]i[[char NORM]], little [[char LTRL]]i[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big eye! Find little eye!",
+  "lang": "en-US",
+  "text": "Big eye! Find little eye!",
+  "render": "Big [[char LTRL]]i[[char NORM]]! Find little [[char LTRL]]i[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big jay, little jay!",
+  "lang": "en-US",
+  "text": "Big jay, little jay!",
+  "render": "Big [[char LTRL]]j[[char NORM]], little [[char LTRL]]j[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big jay! Find little jay!",
+  "lang": "en-US",
+  "text": "Big jay! Find little jay!",
+  "render": "Big [[char LTRL]]j[[char NORM]]! Find little [[char LTRL]]j[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big kay, little kay!",
+  "lang": "en-US",
+  "text": "Big kay, little kay!",
+  "render": "Big [[char LTRL]]k[[char NORM]], little [[char LTRL]]k[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big kay! Find little kay!",
+  "lang": "en-US",
+  "text": "Big kay! Find little kay!",
+  "render": "Big [[char LTRL]]k[[char NORM]]! Find little [[char LTRL]]k[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big oh, little oh!",
+  "lang": "en-US",
+  "text": "Big oh, little oh!",
+  "render": "Big [[char LTRL]]o[[char NORM]], little [[char LTRL]]o[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big oh! Find little oh!",
+  "lang": "en-US",
+  "text": "Big oh! Find little oh!",
+  "render": "Big [[char LTRL]]o[[char NORM]]! Find little [[char LTRL]]o[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big pee, little pee!",
+  "lang": "en-US",
+  "text": "Big pee, little pee!",
+  "render": "Big [[char LTRL]]p[[char NORM]], little [[char LTRL]]p[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big pee! Find little pee!",
+  "lang": "en-US",
+  "text": "Big pee! Find little pee!",
+  "render": "Big [[char LTRL]]p[[char NORM]]! Find little [[char LTRL]]p[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big see, little see!",
+  "lang": "en-US",
+  "text": "Big see, little see!",
+  "render": "Big [[char LTRL]]c[[char NORM]], little [[char LTRL]]c[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big see! Find little see!",
+  "lang": "en-US",
+  "text": "Big see! Find little see!",
+  "render": "Big [[char LTRL]]c[[char NORM]]! Find little [[char LTRL]]c[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big tee, little tee!",
+  "lang": "en-US",
+  "text": "Big tee, little tee!",
+  "render": "Big [[char LTRL]]t[[char NORM]], little [[char LTRL]]t[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big tee! Find little tee!",
+  "lang": "en-US",
+  "text": "Big tee! Find little tee!",
+  "render": "Big [[char LTRL]]t[[char NORM]]! Find little [[char LTRL]]t[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big vee, little vee!",
+  "lang": "en-US",
+  "text": "Big vee, little vee!",
+  "render": "Big [[char LTRL]]v[[char NORM]], little [[char LTRL]]v[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big vee! Find little vee!",
+  "lang": "en-US",
+  "text": "Big vee! Find little vee!",
+  "render": "Big [[char LTRL]]v[[char NORM]]! Find little [[char LTRL]]v[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big why, little why!",
+  "lang": "en-US",
+  "text": "Big why, little why!",
+  "render": "Big [[char LTRL]]y[[char NORM]], little [[char LTRL]]y[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big why! Find little why!",
+  "lang": "en-US",
+  "text": "Big why! Find little why!",
+  "render": "Big [[char LTRL]]y[[char NORM]]! Find little [[char LTRL]]y[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big you, little you!",
+  "lang": "en-US",
+  "text": "Big you, little you!",
+  "render": "Big [[char LTRL]]u[[char NORM]], little [[char LTRL]]u[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big you! Find little you!",
+  "lang": "en-US",
+  "text": "Big you! Find little you!",
+  "render": "Big [[char LTRL]]u[[char NORM]]! Find little [[char LTRL]]u[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big zee, little zee!",
+  "lang": "en-US",
+  "text": "Big zee, little zee!",
+  "render": "Big [[char LTRL]]z[[char NORM]], little [[char LTRL]]z[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Big zee! Find little zee!",
+  "lang": "en-US",
+  "text": "Big zee! Find little zee!",
+  "render": "Big [[char LTRL]]z[[char NORM]]! Find little [[char LTRL]]z[[char NORM]]!"
+ },
+ {
+  "key": "en-US|big!",
+  "lang": "en-US",
+  "text": "big!",
+  "render": "big!"
+ },
+ {
+  "key": "en-US|black",
+  "lang": "en-US",
+  "text": "black",
+  "render": "black"
+ },
+ {
+  "key": "en-US|black!",
+  "lang": "en-US",
+  "text": "black!",
+  "render": "black!"
+ },
+ {
+  "key": "en-US|blue",
+  "lang": "en-US",
+  "text": "blue",
+  "render": "blue"
+ },
+ {
+  "key": "en-US|blue!",
+  "lang": "en-US",
+  "text": "blue!",
+  "render": "blue!"
+ },
+ {
+  "key": "en-US|brown",
+  "lang": "en-US",
+  "text": "brown",
+  "render": "brown"
+ },
+ {
+  "key": "en-US|brown!",
+  "lang": "en-US",
+  "text": "brown!",
+  "render": "brown!"
+ },
+ {
+  "key": "en-US|can",
+  "lang": "en-US",
+  "text": "can",
+  "render": "can"
+ },
+ {
+  "key": "en-US|can!",
+  "lang": "en-US",
+  "text": "can!",
+  "render": "can!"
+ },
+ {
+  "key": "en-US|cat",
+  "lang": "en-US",
+  "text": "cat",
+  "render": "cat"
+ },
+ {
+  "key": "en-US|cat!",
+  "lang": "en-US",
+  "text": "cat!",
+  "render": "cat!"
+ },
+ {
+  "key": "en-US|circle",
+  "lang": "en-US",
+  "text": "circle",
+  "render": "circle"
+ },
+ {
+  "key": "en-US|circle!",
+  "lang": "en-US",
+  "text": "circle!",
+  "render": "circle!"
+ },
+ {
+  "key": "en-US|Count them! How many?",
+  "lang": "en-US",
+  "text": "Count them! How many?",
+  "render": "Count them! How many?"
+ },
+ {
+  "key": "en-US|Counting Canyon! Roll under the right answer!",
+  "lang": "en-US",
+  "text": "Counting Canyon! Roll under the right answer!",
+  "render": "Counting Canyon! Roll under the right answer!"
+ },
+ {
+  "key": "en-US|Counting Canyon! Tap again to play.",
+  "lang": "en-US",
+  "text": "Counting Canyon! Tap again to play.",
+  "render": "Counting Canyon! Tap again to play."
+ },
+ {
+  "key": "en-US|cue",
+  "lang": "en-US",
+  "text": "cue",
+  "render": "[[char LTRL]]q[[char NORM]]"
+ },
+ {
+  "key": "en-US|cue!",
+  "lang": "en-US",
+  "text": "cue!",
+  "render": "[[char LTRL]]q[[char NORM]]!"
+ },
+ {
+  "key": "en-US|dad",
+  "lang": "en-US",
+  "text": "dad",
+  "render": "dad"
+ },
+ {
+  "key": "en-US|dad!",
+  "lang": "en-US",
+  "text": "dad!",
+  "render": "dad!"
+ },
+ {
+  "key": "en-US|dee",
+  "lang": "en-US",
+  "text": "dee",
+  "render": "[[char LTRL]]d[[char NORM]]"
+ },
+ {
+  "key": "en-US|dee!",
+  "lang": "en-US",
+  "text": "dee!",
+  "render": "[[char LTRL]]d[[char NORM]]!"
+ },
+ {
+  "key": "en-US|diamond",
+  "lang": "en-US",
+  "text": "diamond",
+  "render": "diamond"
+ },
+ {
+  "key": "en-US|diamond!",
+  "lang": "en-US",
+  "text": "diamond!",
+  "render": "diamond!"
+ },
+ {
+  "key": "en-US|dog",
+  "lang": "en-US",
+  "text": "dog",
+  "render": "dog"
+ },
+ {
+  "key": "en-US|dog!",
+  "lang": "en-US",
+  "text": "dog!",
+  "render": "dog!"
+ },
+ {
+  "key": "en-US|double you",
+  "lang": "en-US",
+  "text": "double you",
+  "render": "[[char LTRL]]w[[char NORM]]"
+ },
+ {
+  "key": "en-US|double you!",
+  "lang": "en-US",
+  "text": "double you!",
+  "render": "[[char LTRL]]w[[char NORM]]!"
+ },
+ {
+  "key": "en-US|ee",
+  "lang": "en-US",
+  "text": "ee",
+  "render": "[[char LTRL]]e[[char NORM]]"
+ },
+ {
+  "key": "en-US|ee!",
+  "lang": "en-US",
+  "text": "ee!",
+  "render": "[[char LTRL]]e[[char NORM]]!"
+ },
+ {
+  "key": "en-US|eff",
+  "lang": "en-US",
+  "text": "eff",
+  "render": "[[char LTRL]]f[[char NORM]]"
+ },
+ {
+  "key": "en-US|eff!",
+  "lang": "en-US",
+  "text": "eff!",
+  "render": "[[char LTRL]]f[[char NORM]]!"
+ },
+ {
+  "key": "en-US|eight",
+  "lang": "en-US",
+  "text": "eight",
+  "render": "eight"
+ },
+ {
+  "key": "en-US|eight minus five is three!",
+  "lang": "en-US",
+  "text": "eight minus five is three!",
+  "render": "eight minus five is three!"
+ },
+ {
+  "key": "en-US|eight minus five?",
+  "lang": "en-US",
+  "text": "eight minus five?",
+  "render": "eight minus five?"
+ },
+ {
+  "key": "en-US|eight minus four is four!",
+  "lang": "en-US",
+  "text": "eight minus four is four!",
+  "render": "eight minus four is four!"
+ },
+ {
+  "key": "en-US|eight minus four?",
+  "lang": "en-US",
+  "text": "eight minus four?",
+  "render": "eight minus four?"
+ },
+ {
+  "key": "en-US|eight minus one is seven!",
+  "lang": "en-US",
+  "text": "eight minus one is seven!",
+  "render": "eight minus one is seven!"
+ },
+ {
+  "key": "en-US|eight minus one?",
+  "lang": "en-US",
+  "text": "eight minus one?",
+  "render": "eight minus one?"
+ },
+ {
+  "key": "en-US|eight minus three is five!",
+  "lang": "en-US",
+  "text": "eight minus three is five!",
+  "render": "eight minus three is five!"
+ },
+ {
+  "key": "en-US|eight minus three?",
+  "lang": "en-US",
+  "text": "eight minus three?",
+  "render": "eight minus three?"
+ },
+ {
+  "key": "en-US|eight minus two is six!",
+  "lang": "en-US",
+  "text": "eight minus two is six!",
+  "render": "eight minus two is six!"
+ },
+ {
+  "key": "en-US|eight minus two?",
+  "lang": "en-US",
+  "text": "eight minus two?",
+  "render": "eight minus two?"
+ },
+ {
+  "key": "en-US|eight!",
+  "lang": "en-US",
+  "text": "eight!",
+  "render": "eight!"
+ },
+ {
+  "key": "en-US|eighteen",
+  "lang": "en-US",
+  "text": "eighteen",
+  "render": "eighteen"
+ },
+ {
+  "key": "en-US|eighteen!",
+  "lang": "en-US",
+  "text": "eighteen!",
+  "render": "eighteen!"
+ },
+ {
+  "key": "en-US|el",
+  "lang": "en-US",
+  "text": "el",
+  "render": "[[char LTRL]]l[[char NORM]]"
+ },
+ {
+  "key": "en-US|el!",
+  "lang": "en-US",
+  "text": "el!",
+  "render": "[[char LTRL]]l[[char NORM]]!"
+ },
+ {
+  "key": "en-US|eleven",
+  "lang": "en-US",
+  "text": "eleven",
+  "render": "eleven"
+ },
+ {
+  "key": "en-US|eleven!",
+  "lang": "en-US",
+  "text": "eleven!",
+  "render": "eleven!"
+ },
+ {
+  "key": "en-US|em",
+  "lang": "en-US",
+  "text": "em",
+  "render": "[[char LTRL]]m[[char NORM]]"
+ },
+ {
+  "key": "en-US|em!",
+  "lang": "en-US",
+  "text": "em!",
+  "render": "[[char LTRL]]m[[char NORM]]!"
+ },
+ {
+  "key": "en-US|en",
+  "lang": "en-US",
+  "text": "en",
+  "render": "[[char LTRL]]n[[char NORM]]"
+ },
+ {
+  "key": "en-US|en!",
+  "lang": "en-US",
+  "text": "en!",
+  "render": "[[char LTRL]]n[[char NORM]]!"
+ },
+ {
+  "key": "en-US|ess",
+  "lang": "en-US",
+  "text": "ess",
+  "render": "[[char LTRL]]s[[char NORM]]"
+ },
+ {
+  "key": "en-US|ess!",
+  "lang": "en-US",
+  "text": "ess!",
+  "render": "[[char LTRL]]s[[char NORM]]!"
+ },
+ {
+  "key": "en-US|ex",
+  "lang": "en-US",
+  "text": "ex",
+  "render": "[[char LTRL]]x[[char NORM]]"
+ },
+ {
+  "key": "en-US|ex!",
+  "lang": "en-US",
+  "text": "ex!",
+  "render": "[[char LTRL]]x[[char NORM]]!"
+ },
+ {
+  "key": "en-US|eye",
+  "lang": "en-US",
+  "text": "eye",
+  "render": "[[char LTRL]]i[[char NORM]]"
+ },
+ {
+  "key": "en-US|eye!",
+  "lang": "en-US",
+  "text": "eye!",
+  "render": "[[char LTRL]]i[[char NORM]]!"
+ },
+ {
+  "key": "en-US|fifteen",
+  "lang": "en-US",
+  "text": "fifteen",
+  "render": "fifteen"
+ },
+ {
+  "key": "en-US|fifteen!",
+  "lang": "en-US",
+  "text": "fifteen!",
+  "render": "fifteen!"
+ },
+ {
+  "key": "en-US|Find",
+  "lang": "en-US",
+  "text": "Find",
+  "render": "Find"
+ },
+ {
+  "key": "en-US|Find aitch!",
+  "lang": "en-US",
+  "text": "Find aitch!",
+  "render": "Find [[char LTRL]]h[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find are!",
+  "lang": "en-US",
+  "text": "Find are!",
+  "render": "Find [[char LTRL]]r[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find ay!",
+  "lang": "en-US",
+  "text": "Find ay!",
+  "render": "Find [[char LTRL]]a[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find bee!",
+  "lang": "en-US",
+  "text": "Find bee!",
+  "render": "Find [[char LTRL]]b[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find black!",
+  "lang": "en-US",
+  "text": "Find black!",
+  "render": "Find black!"
+ },
+ {
+  "key": "en-US|Find blue!",
+  "lang": "en-US",
+  "text": "Find blue!",
+  "render": "Find blue!"
+ },
+ {
+  "key": "en-US|Find brown!",
+  "lang": "en-US",
+  "text": "Find brown!",
+  "render": "Find brown!"
+ },
+ {
+  "key": "en-US|Find cue!",
+  "lang": "en-US",
+  "text": "Find cue!",
+  "render": "Find [[char LTRL]]q[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find dee!",
+  "lang": "en-US",
+  "text": "Find dee!",
+  "render": "Find [[char LTRL]]d[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find double you!",
+  "lang": "en-US",
+  "text": "Find double you!",
+  "render": "Find [[char LTRL]]w[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find ee!",
+  "lang": "en-US",
+  "text": "Find ee!",
+  "render": "Find [[char LTRL]]e[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find eff!",
+  "lang": "en-US",
+  "text": "Find eff!",
+  "render": "Find [[char LTRL]]f[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find eight!",
+  "lang": "en-US",
+  "text": "Find eight!",
+  "render": "Find eight!"
+ },
+ {
+  "key": "en-US|Find eighteen!",
+  "lang": "en-US",
+  "text": "Find eighteen!",
+  "render": "Find eighteen!"
+ },
+ {
+  "key": "en-US|Find el!",
+  "lang": "en-US",
+  "text": "Find el!",
+  "render": "Find [[char LTRL]]l[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find eleven!",
+  "lang": "en-US",
+  "text": "Find eleven!",
+  "render": "Find eleven!"
+ },
+ {
+  "key": "en-US|Find em!",
+  "lang": "en-US",
+  "text": "Find em!",
+  "render": "Find [[char LTRL]]m[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find en!",
+  "lang": "en-US",
+  "text": "Find en!",
+  "render": "Find [[char LTRL]]n[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find ess!",
+  "lang": "en-US",
+  "text": "Find ess!",
+  "render": "Find [[char LTRL]]s[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find ex!",
+  "lang": "en-US",
+  "text": "Find ex!",
+  "render": "Find [[char LTRL]]x[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find eye!",
+  "lang": "en-US",
+  "text": "Find eye!",
+  "render": "Find [[char LTRL]]i[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find fifteen!",
+  "lang": "en-US",
+  "text": "Find fifteen!",
+  "render": "Find fifteen!"
+ },
+ {
+  "key": "en-US|Find five!",
+  "lang": "en-US",
+  "text": "Find five!",
+  "render": "Find five!"
+ },
+ {
+  "key": "en-US|Find four!",
+  "lang": "en-US",
+  "text": "Find four!",
+  "render": "Find four!"
+ },
+ {
+  "key": "en-US|Find fourteen!",
+  "lang": "en-US",
+  "text": "Find fourteen!",
+  "render": "Find fourteen!"
+ },
+ {
+  "key": "en-US|Find gray!",
+  "lang": "en-US",
+  "text": "Find gray!",
+  "render": "Find gray!"
+ },
+ {
+  "key": "en-US|Find green!",
+  "lang": "en-US",
+  "text": "Find green!",
+  "render": "Find green!"
+ },
+ {
+  "key": "en-US|Find jay!",
+  "lang": "en-US",
+  "text": "Find jay!",
+  "render": "Find [[char LTRL]]j[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find jee!",
+  "lang": "en-US",
+  "text": "Find jee!",
+  "render": "Find [[char LTRL]]g[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find kay!",
+  "lang": "en-US",
+  "text": "Find kay!",
+  "render": "Find [[char LTRL]]k[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find little aitch!",
+  "lang": "en-US",
+  "text": "Find little aitch!",
+  "render": "Find little [[char LTRL]]h[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find little are!",
+  "lang": "en-US",
+  "text": "Find little are!",
+  "render": "Find little [[char LTRL]]r[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find little ay!",
+  "lang": "en-US",
+  "text": "Find little ay!",
+  "render": "Find little [[char LTRL]]a[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find little bee!",
+  "lang": "en-US",
+  "text": "Find little bee!",
+  "render": "Find little [[char LTRL]]b[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find little cue!",
+  "lang": "en-US",
+  "text": "Find little cue!",
+  "render": "Find little [[char LTRL]]q[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find little dee!",
+  "lang": "en-US",
+  "text": "Find little dee!",
+  "render": "Find little [[char LTRL]]d[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find little double you!",
+  "lang": "en-US",
+  "text": "Find little double you!",
+  "render": "Find little [[char LTRL]]w[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find little ee!",
+  "lang": "en-US",
+  "text": "Find little ee!",
+  "render": "Find little [[char LTRL]]e[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find little eff!",
+  "lang": "en-US",
+  "text": "Find little eff!",
+  "render": "Find little [[char LTRL]]f[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find little el!",
+  "lang": "en-US",
+  "text": "Find little el!",
+  "render": "Find little [[char LTRL]]l[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find little em!",
+  "lang": "en-US",
+  "text": "Find little em!",
+  "render": "Find little [[char LTRL]]m[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find little en!",
+  "lang": "en-US",
+  "text": "Find little en!",
+  "render": "Find little [[char LTRL]]n[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find little ess!",
+  "lang": "en-US",
+  "text": "Find little ess!",
+  "render": "Find little [[char LTRL]]s[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find little ex!",
+  "lang": "en-US",
+  "text": "Find little ex!",
+  "render": "Find little [[char LTRL]]x[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find little eye!",
+  "lang": "en-US",
+  "text": "Find little eye!",
+  "render": "Find little [[char LTRL]]i[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find little jay!",
+  "lang": "en-US",
+  "text": "Find little jay!",
+  "render": "Find little [[char LTRL]]j[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find little jee!",
+  "lang": "en-US",
+  "text": "Find little jee!",
+  "render": "Find little [[char LTRL]]g[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find little kay!",
+  "lang": "en-US",
+  "text": "Find little kay!",
+  "render": "Find little [[char LTRL]]k[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find little oh!",
+  "lang": "en-US",
+  "text": "Find little oh!",
+  "render": "Find little [[char LTRL]]o[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find little pee!",
+  "lang": "en-US",
+  "text": "Find little pee!",
+  "render": "Find little [[char LTRL]]p[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find little see!",
+  "lang": "en-US",
+  "text": "Find little see!",
+  "render": "Find little [[char LTRL]]c[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find little tee!",
+  "lang": "en-US",
+  "text": "Find little tee!",
+  "render": "Find little [[char LTRL]]t[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find little vee!",
+  "lang": "en-US",
+  "text": "Find little vee!",
+  "render": "Find little [[char LTRL]]v[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find little why!",
+  "lang": "en-US",
+  "text": "Find little why!",
+  "render": "Find little [[char LTRL]]y[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find little you!",
+  "lang": "en-US",
+  "text": "Find little you!",
+  "render": "Find little [[char LTRL]]u[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find little zee!",
+  "lang": "en-US",
+  "text": "Find little zee!",
+  "render": "Find little [[char LTRL]]z[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find nine!",
+  "lang": "en-US",
+  "text": "Find nine!",
+  "render": "Find nine!"
+ },
+ {
+  "key": "en-US|Find nineteen!",
+  "lang": "en-US",
+  "text": "Find nineteen!",
+  "render": "Find nineteen!"
+ },
+ {
+  "key": "en-US|Find oh!",
+  "lang": "en-US",
+  "text": "Find oh!",
+  "render": "Find [[char LTRL]]o[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find one!",
+  "lang": "en-US",
+  "text": "Find one!",
+  "render": "Find one!"
+ },
+ {
+  "key": "en-US|Find orange!",
+  "lang": "en-US",
+  "text": "Find orange!",
+  "render": "Find orange!"
+ },
+ {
+  "key": "en-US|Find pee!",
+  "lang": "en-US",
+  "text": "Find pee!",
+  "render": "Find [[char LTRL]]p[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find pink!",
+  "lang": "en-US",
+  "text": "Find pink!",
+  "render": "Find pink!"
+ },
+ {
+  "key": "en-US|Find purple!",
+  "lang": "en-US",
+  "text": "Find purple!",
+  "render": "Find purple!"
+ },
+ {
+  "key": "en-US|Find red!",
+  "lang": "en-US",
+  "text": "Find red!",
+  "render": "Find red!"
+ },
+ {
+  "key": "en-US|Find see!",
+  "lang": "en-US",
+  "text": "Find see!",
+  "render": "Find [[char LTRL]]c[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find seven!",
+  "lang": "en-US",
+  "text": "Find seven!",
+  "render": "Find seven!"
+ },
+ {
+  "key": "en-US|Find seventeen!",
+  "lang": "en-US",
+  "text": "Find seventeen!",
+  "render": "Find seventeen!"
+ },
+ {
+  "key": "en-US|Find six!",
+  "lang": "en-US",
+  "text": "Find six!",
+  "render": "Find six!"
+ },
+ {
+  "key": "en-US|Find sixteen!",
+  "lang": "en-US",
+  "text": "Find sixteen!",
+  "render": "Find sixteen!"
+ },
+ {
+  "key": "en-US|Find tee!",
+  "lang": "en-US",
+  "text": "Find tee!",
+  "render": "Find [[char LTRL]]t[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find ten!",
+  "lang": "en-US",
+  "text": "Find ten!",
+  "render": "Find ten!"
+ },
+ {
+  "key": "en-US|Find the circle!",
+  "lang": "en-US",
+  "text": "Find the circle!",
+  "render": "Find the circle!"
+ },
+ {
+  "key": "en-US|Find the diamond!",
+  "lang": "en-US",
+  "text": "Find the diamond!",
+  "render": "Find the diamond!"
+ },
+ {
+  "key": "en-US|Find the heart!",
+  "lang": "en-US",
+  "text": "Find the heart!",
+  "render": "Find the heart!"
+ },
+ {
+  "key": "en-US|Find the hexagon!",
+  "lang": "en-US",
+  "text": "Find the hexagon!",
+  "render": "Find the hexagon!"
+ },
+ {
+  "key": "en-US|Find the moon!",
+  "lang": "en-US",
+  "text": "Find the moon!",
+  "render": "Find the moon!"
+ },
+ {
+  "key": "en-US|Find the oval!",
+  "lang": "en-US",
+  "text": "Find the oval!",
+  "render": "Find the oval!"
+ },
+ {
+  "key": "en-US|Find the rectangle!",
+  "lang": "en-US",
+  "text": "Find the rectangle!",
+  "render": "Find the rectangle!"
+ },
+ {
+  "key": "en-US|Find the square!",
+  "lang": "en-US",
+  "text": "Find the square!",
+  "render": "Find the square!"
+ },
+ {
+  "key": "en-US|Find the star!",
+  "lang": "en-US",
+  "text": "Find the star!",
+  "render": "Find the star!"
+ },
+ {
+  "key": "en-US|Find the triangle!",
+  "lang": "en-US",
+  "text": "Find the triangle!",
+  "render": "Find the triangle!"
+ },
+ {
+  "key": "en-US|Find the word, a!",
+  "lang": "en-US",
+  "text": "Find the word, a!",
+  "render": "Find the word, a!"
+ },
+ {
+  "key": "en-US|Find the word, and!",
+  "lang": "en-US",
+  "text": "Find the word, and!",
+  "render": "Find the word, and!"
+ },
+ {
+  "key": "en-US|Find the word, big!",
+  "lang": "en-US",
+  "text": "Find the word, big!",
+  "render": "Find the word, big!"
+ },
+ {
+  "key": "en-US|Find the word, can!",
+  "lang": "en-US",
+  "text": "Find the word, can!",
+  "render": "Find the word, can!"
+ },
+ {
+  "key": "en-US|Find the word, cat!",
+  "lang": "en-US",
+  "text": "Find the word, cat!",
+  "render": "Find the word, cat!"
+ },
+ {
+  "key": "en-US|Find the word, dad!",
+  "lang": "en-US",
+  "text": "Find the word, dad!",
+  "render": "Find the word, dad!"
+ },
+ {
+  "key": "en-US|Find the word, dog!",
+  "lang": "en-US",
+  "text": "Find the word, dog!",
+  "render": "Find the word, dog!"
+ },
+ {
+  "key": "en-US|Find the word, go!",
+  "lang": "en-US",
+  "text": "Find the word, go!",
+  "render": "Find the word, go!"
+ },
+ {
+  "key": "en-US|Find the word, he!",
+  "lang": "en-US",
+  "text": "Find the word, he!",
+  "render": "Find the word, he!"
+ },
+ {
+  "key": "en-US|Find the word, I!",
+  "lang": "en-US",
+  "text": "Find the word, I!",
+  "render": "Find the word, I!"
+ },
+ {
+  "key": "en-US|Find the word, in!",
+  "lang": "en-US",
+  "text": "Find the word, in!",
+  "render": "Find the word, in!"
+ },
+ {
+  "key": "en-US|Find the word, is!",
+  "lang": "en-US",
+  "text": "Find the word, is!",
+  "render": "Find the word, is!"
+ },
+ {
+  "key": "en-US|Find the word, like!",
+  "lang": "en-US",
+  "text": "Find the word, like!",
+  "render": "Find the word, like!"
+ },
+ {
+  "key": "en-US|Find the word, look!",
+  "lang": "en-US",
+  "text": "Find the word, look!",
+  "render": "Find the word, look!"
+ },
+ {
+  "key": "en-US|Find the word, me!",
+  "lang": "en-US",
+  "text": "Find the word, me!",
+  "render": "Find the word, me!"
+ },
+ {
+  "key": "en-US|Find the word, mom!",
+  "lang": "en-US",
+  "text": "Find the word, mom!",
+  "render": "Find the word, mom!"
+ },
+ {
+  "key": "en-US|Find the word, my!",
+  "lang": "en-US",
+  "text": "Find the word, my!",
+  "render": "Find the word, my!"
+ },
+ {
+  "key": "en-US|Find the word, no!",
+  "lang": "en-US",
+  "text": "Find the word, no!",
+  "render": "Find the word, no!"
+ },
+ {
+  "key": "en-US|Find the word, play!",
+  "lang": "en-US",
+  "text": "Find the word, play!",
+  "render": "Find the word, play!"
+ },
+ {
+  "key": "en-US|Find the word, red!",
+  "lang": "en-US",
+  "text": "Find the word, red!",
+  "render": "Find the word, red!"
+ },
+ {
+  "key": "en-US|Find the word, run!",
+  "lang": "en-US",
+  "text": "Find the word, run!",
+  "render": "Find the word, run!"
+ },
+ {
+  "key": "en-US|Find the word, see!",
+  "lang": "en-US",
+  "text": "Find the word, see!",
+  "render": "Find the word, see!"
+ },
+ {
+  "key": "en-US|Find the word, she!",
+  "lang": "en-US",
+  "text": "Find the word, she!",
+  "render": "Find the word, she!"
+ },
+ {
+  "key": "en-US|Find the word, the!",
+  "lang": "en-US",
+  "text": "Find the word, the!",
+  "render": "Find the word, the!"
+ },
+ {
+  "key": "en-US|Find the word, to!",
+  "lang": "en-US",
+  "text": "Find the word, to!",
+  "render": "Find the word, to!"
+ },
+ {
+  "key": "en-US|Find the word, up!",
+  "lang": "en-US",
+  "text": "Find the word, up!",
+  "render": "Find the word, up!"
+ },
+ {
+  "key": "en-US|Find the word, we!",
+  "lang": "en-US",
+  "text": "Find the word, we!",
+  "render": "Find the word, we!"
+ },
+ {
+  "key": "en-US|Find the word, yes!",
+  "lang": "en-US",
+  "text": "Find the word, yes!",
+  "render": "Find the word, yes!"
+ },
+ {
+  "key": "en-US|Find the word, you!",
+  "lang": "en-US",
+  "text": "Find the word, you!",
+  "render": "Find the word, you!"
+ },
+ {
+  "key": "en-US|Find thirteen!",
+  "lang": "en-US",
+  "text": "Find thirteen!",
+  "render": "Find thirteen!"
+ },
+ {
+  "key": "en-US|Find three!",
+  "lang": "en-US",
+  "text": "Find three!",
+  "render": "Find three!"
+ },
+ {
+  "key": "en-US|Find twelve!",
+  "lang": "en-US",
+  "text": "Find twelve!",
+  "render": "Find twelve!"
+ },
+ {
+  "key": "en-US|Find twenty!",
+  "lang": "en-US",
+  "text": "Find twenty!",
+  "render": "Find twenty!"
+ },
+ {
+  "key": "en-US|Find two!",
+  "lang": "en-US",
+  "text": "Find two!",
+  "render": "Find two!"
+ },
+ {
+  "key": "en-US|Find vee!",
+  "lang": "en-US",
+  "text": "Find vee!",
+  "render": "Find [[char LTRL]]v[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find white!",
+  "lang": "en-US",
+  "text": "Find white!",
+  "render": "Find white!"
+ },
+ {
+  "key": "en-US|Find why!",
+  "lang": "en-US",
+  "text": "Find why!",
+  "render": "Find [[char LTRL]]y[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find you!",
+  "lang": "en-US",
+  "text": "Find you!",
+  "render": "Find [[char LTRL]]u[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Find zee!",
+  "lang": "en-US",
+  "text": "Find zee!",
+  "render": "Find [[char LTRL]]z[[char NORM]]!"
+ },
+ {
+  "key": "en-US|First Words! Roll under the right answer!",
+  "lang": "en-US",
+  "text": "First Words! Roll under the right answer!",
+  "render": "First Words! Roll under the right answer!"
+ },
+ {
+  "key": "en-US|First Words! Tap again to play.",
+  "lang": "en-US",
+  "text": "First Words! Tap again to play.",
+  "render": "First Words! Tap again to play."
+ },
+ {
+  "key": "en-US|five",
+  "lang": "en-US",
+  "text": "five",
+  "render": "five"
+ },
+ {
+  "key": "en-US|five minus five is zero!",
+  "lang": "en-US",
+  "text": "five minus five is zero!",
+  "render": "five minus five is zero!"
+ },
+ {
+  "key": "en-US|five minus five?",
+  "lang": "en-US",
+  "text": "five minus five?",
+  "render": "five minus five?"
+ },
+ {
+  "key": "en-US|five minus four is one!",
+  "lang": "en-US",
+  "text": "five minus four is one!",
+  "render": "five minus four is one!"
+ },
+ {
+  "key": "en-US|five minus four?",
+  "lang": "en-US",
+  "text": "five minus four?",
+  "render": "five minus four?"
+ },
+ {
+  "key": "en-US|five minus one is four!",
+  "lang": "en-US",
+  "text": "five minus one is four!",
+  "render": "five minus one is four!"
+ },
+ {
+  "key": "en-US|five minus one?",
+  "lang": "en-US",
+  "text": "five minus one?",
+  "render": "five minus one?"
+ },
+ {
+  "key": "en-US|five minus three is two!",
+  "lang": "en-US",
+  "text": "five minus three is two!",
+  "render": "five minus three is two!"
+ },
+ {
+  "key": "en-US|five minus three?",
+  "lang": "en-US",
+  "text": "five minus three?",
+  "render": "five minus three?"
+ },
+ {
+  "key": "en-US|five minus two is three!",
+  "lang": "en-US",
+  "text": "five minus two is three!",
+  "render": "five minus two is three!"
+ },
+ {
+  "key": "en-US|five minus two?",
+  "lang": "en-US",
+  "text": "five minus two?",
+  "render": "five minus two?"
+ },
+ {
+  "key": "en-US|five plus five is ten!",
+  "lang": "en-US",
+  "text": "five plus five is ten!",
+  "render": "five plus five is ten!"
+ },
+ {
+  "key": "en-US|five plus five?",
+  "lang": "en-US",
+  "text": "five plus five?",
+  "render": "five plus five?"
+ },
+ {
+  "key": "en-US|five plus four is nine!",
+  "lang": "en-US",
+  "text": "five plus four is nine!",
+  "render": "five plus four is nine!"
+ },
+ {
+  "key": "en-US|five plus four?",
+  "lang": "en-US",
+  "text": "five plus four?",
+  "render": "five plus four?"
+ },
+ {
+  "key": "en-US|five plus one is six!",
+  "lang": "en-US",
+  "text": "five plus one is six!",
+  "render": "five plus one is six!"
+ },
+ {
+  "key": "en-US|five plus one?",
+  "lang": "en-US",
+  "text": "five plus one?",
+  "render": "five plus one?"
+ },
+ {
+  "key": "en-US|five plus three is eight!",
+  "lang": "en-US",
+  "text": "five plus three is eight!",
+  "render": "five plus three is eight!"
+ },
+ {
+  "key": "en-US|five plus three?",
+  "lang": "en-US",
+  "text": "five plus three?",
+  "render": "five plus three?"
+ },
+ {
+  "key": "en-US|five plus two is seven!",
+  "lang": "en-US",
+  "text": "five plus two is seven!",
+  "render": "five plus two is seven!"
+ },
+ {
+  "key": "en-US|five plus two?",
+  "lang": "en-US",
+  "text": "five plus two?",
+  "render": "five plus two?"
+ },
+ {
+  "key": "en-US|five!",
+  "lang": "en-US",
+  "text": "five!",
+  "render": "five!"
+ },
+ {
+  "key": "en-US|four",
+  "lang": "en-US",
+  "text": "four",
+  "render": "four"
+ },
+ {
+  "key": "en-US|four minus four is zero!",
+  "lang": "en-US",
+  "text": "four minus four is zero!",
+  "render": "four minus four is zero!"
+ },
+ {
+  "key": "en-US|four minus four?",
+  "lang": "en-US",
+  "text": "four minus four?",
+  "render": "four minus four?"
+ },
+ {
+  "key": "en-US|four minus one is three!",
+  "lang": "en-US",
+  "text": "four minus one is three!",
+  "render": "four minus one is three!"
+ },
+ {
+  "key": "en-US|four minus one?",
+  "lang": "en-US",
+  "text": "four minus one?",
+  "render": "four minus one?"
+ },
+ {
+  "key": "en-US|four minus three is one!",
+  "lang": "en-US",
+  "text": "four minus three is one!",
+  "render": "four minus three is one!"
+ },
+ {
+  "key": "en-US|four minus three?",
+  "lang": "en-US",
+  "text": "four minus three?",
+  "render": "four minus three?"
+ },
+ {
+  "key": "en-US|four minus two is two!",
+  "lang": "en-US",
+  "text": "four minus two is two!",
+  "render": "four minus two is two!"
+ },
+ {
+  "key": "en-US|four minus two?",
+  "lang": "en-US",
+  "text": "four minus two?",
+  "render": "four minus two?"
+ },
+ {
+  "key": "en-US|four plus five is nine!",
+  "lang": "en-US",
+  "text": "four plus five is nine!",
+  "render": "four plus five is nine!"
+ },
+ {
+  "key": "en-US|four plus five?",
+  "lang": "en-US",
+  "text": "four plus five?",
+  "render": "four plus five?"
+ },
+ {
+  "key": "en-US|four plus four is eight!",
+  "lang": "en-US",
+  "text": "four plus four is eight!",
+  "render": "four plus four is eight!"
+ },
+ {
+  "key": "en-US|four plus four?",
+  "lang": "en-US",
+  "text": "four plus four?",
+  "render": "four plus four?"
+ },
+ {
+  "key": "en-US|four plus one is five!",
+  "lang": "en-US",
+  "text": "four plus one is five!",
+  "render": "four plus one is five!"
+ },
+ {
+  "key": "en-US|four plus one?",
+  "lang": "en-US",
+  "text": "four plus one?",
+  "render": "four plus one?"
+ },
+ {
+  "key": "en-US|four plus three is seven!",
+  "lang": "en-US",
+  "text": "four plus three is seven!",
+  "render": "four plus three is seven!"
+ },
+ {
+  "key": "en-US|four plus three?",
+  "lang": "en-US",
+  "text": "four plus three?",
+  "render": "four plus three?"
+ },
+ {
+  "key": "en-US|four plus two is six!",
+  "lang": "en-US",
+  "text": "four plus two is six!",
+  "render": "four plus two is six!"
+ },
+ {
+  "key": "en-US|four plus two?",
+  "lang": "en-US",
+  "text": "four plus two?",
+  "render": "four plus two?"
+ },
+ {
+  "key": "en-US|four!",
+  "lang": "en-US",
+  "text": "four!",
+  "render": "four!"
+ },
+ {
+  "key": "en-US|fourteen",
+  "lang": "en-US",
+  "text": "fourteen",
+  "render": "fourteen"
+ },
+ {
+  "key": "en-US|fourteen!",
+  "lang": "en-US",
+  "text": "fourteen!",
+  "render": "fourteen!"
+ },
+ {
+  "key": "en-US|Get 15000 points to unlock the Fire ball!",
+  "lang": "en-US",
+  "text": "Get 15000 points to unlock the Fire ball!",
+  "render": "Get 15000 points to unlock the Fire ball!"
+ },
+ {
+  "key": "en-US|Get 2000 points to unlock the Rainbow ball!",
+  "lang": "en-US",
+  "text": "Get 2000 points to unlock the Rainbow ball!",
+  "render": "Get 2000 points to unlock the Rainbow ball!"
+ },
+ {
+  "key": "en-US|Get 30000 points to unlock the Galaxy ball!",
+  "lang": "en-US",
+  "text": "Get 30000 points to unlock the Galaxy ball!",
+  "render": "Get 30000 points to unlock the Galaxy ball!"
+ },
+ {
+  "key": "en-US|Get 6000 points to unlock the Candy ball!",
+  "lang": "en-US",
+  "text": "Get 6000 points to unlock the Candy ball!",
+  "render": "Get 6000 points to unlock the Candy ball!"
+ },
+ {
+  "key": "en-US|Get 60000 points to unlock the Gold ball!",
+  "lang": "en-US",
+  "text": "Get 60000 points to unlock the Gold ball!",
+  "render": "Get 60000 points to unlock the Gold ball!"
+ },
+ {
+  "key": "en-US|go",
+  "lang": "en-US",
+  "text": "go",
+  "render": "go"
+ },
+ {
+  "key": "en-US|go!",
+  "lang": "en-US",
+  "text": "go!",
+  "render": "go!"
+ },
+ {
+  "key": "en-US|gray",
+  "lang": "en-US",
+  "text": "gray",
+  "render": "gray"
+ },
+ {
+  "key": "en-US|gray!",
+  "lang": "en-US",
+  "text": "gray!",
+  "render": "gray!"
+ },
+ {
+  "key": "en-US|Great job!",
+  "lang": "en-US",
+  "text": "Great job!",
+  "render": "Great job!"
+ },
+ {
+  "key": "en-US|green",
+  "lang": "en-US",
+  "text": "green",
+  "render": "green"
+ },
+ {
+  "key": "en-US|green!",
+  "lang": "en-US",
+  "text": "green!",
+  "render": "green!"
+ },
+ {
+  "key": "en-US|he",
+  "lang": "en-US",
+  "text": "he",
+  "render": "he"
+ },
+ {
+  "key": "en-US|he!",
+  "lang": "en-US",
+  "text": "he!",
+  "render": "he!"
+ },
+ {
+  "key": "en-US|heart",
+  "lang": "en-US",
+  "text": "heart",
+  "render": "heart"
+ },
+ {
+  "key": "en-US|heart!",
+  "lang": "en-US",
+  "text": "heart!",
+  "render": "heart!"
+ },
+ {
+  "key": "en-US|Here comes a rainbow bridge!",
+  "lang": "en-US",
+  "text": "Here comes a rainbow bridge!",
+  "render": "Here comes a rainbow bridge!"
+ },
+ {
+  "key": "en-US|hexagon",
+  "lang": "en-US",
+  "text": "hexagon",
+  "render": "hexagon"
+ },
+ {
+  "key": "en-US|hexagon!",
+  "lang": "en-US",
+  "text": "hexagon!",
+  "render": "hexagon!"
+ },
+ {
+  "key": "en-US|I",
+  "lang": "en-US",
+  "text": "I",
+  "render": "I"
+ },
+ {
+  "key": "en-US|I!",
+  "lang": "en-US",
+  "text": "I!",
+  "render": "I!"
+ },
+ {
+  "key": "en-US|in",
+  "lang": "en-US",
+  "text": "in",
+  "render": "in"
+ },
+ {
+  "key": "en-US|in!",
+  "lang": "en-US",
+  "text": "in!",
+  "render": "in!"
+ },
+ {
+  "key": "en-US|is",
+  "lang": "en-US",
+  "text": "is",
+  "render": "is"
+ },
+ {
+  "key": "en-US|is!",
+  "lang": "en-US",
+  "text": "is!",
+  "render": "is!"
+ },
+ {
+  "key": "en-US|it",
+  "lang": "en-US",
+  "text": "it",
+  "render": "it"
+ },
+ {
+  "key": "en-US|jay",
+  "lang": "en-US",
+  "text": "jay",
+  "render": "[[char LTRL]]j[[char NORM]]"
+ },
+ {
+  "key": "en-US|jay!",
+  "lang": "en-US",
+  "text": "jay!",
+  "render": "[[char LTRL]]j[[char NORM]]!"
+ },
+ {
+  "key": "en-US|jee",
+  "lang": "en-US",
+  "text": "jee",
+  "render": "[[char LTRL]]g[[char NORM]]"
+ },
+ {
+  "key": "en-US|jee!",
+  "lang": "en-US",
+  "text": "jee!",
+  "render": "[[char LTRL]]g[[char NORM]]!"
+ },
+ {
+  "key": "en-US|kay",
+  "lang": "en-US",
+  "text": "kay",
+  "render": "[[char LTRL]]k[[char NORM]]"
+ },
+ {
+  "key": "en-US|kay!",
+  "lang": "en-US",
+  "text": "kay!",
+  "render": "[[char LTRL]]k[[char NORM]]!"
+ },
+ {
+  "key": "en-US|like",
+  "lang": "en-US",
+  "text": "like",
+  "render": "like"
+ },
+ {
+  "key": "en-US|like!",
+  "lang": "en-US",
+  "text": "like!",
+  "render": "like!"
+ },
+ {
+  "key": "en-US|little aitch!",
+  "lang": "en-US",
+  "text": "little aitch!",
+  "render": "little [[char LTRL]]h[[char NORM]]!"
+ },
+ {
+  "key": "en-US|little are!",
+  "lang": "en-US",
+  "text": "little are!",
+  "render": "little [[char LTRL]]r[[char NORM]]!"
+ },
+ {
+  "key": "en-US|little ay!",
+  "lang": "en-US",
+  "text": "little ay!",
+  "render": "little [[char LTRL]]a[[char NORM]]!"
+ },
+ {
+  "key": "en-US|little bee!",
+  "lang": "en-US",
+  "text": "little bee!",
+  "render": "little [[char LTRL]]b[[char NORM]]!"
+ },
+ {
+  "key": "en-US|little cue!",
+  "lang": "en-US",
+  "text": "little cue!",
+  "render": "little [[char LTRL]]q[[char NORM]]!"
+ },
+ {
+  "key": "en-US|little dee!",
+  "lang": "en-US",
+  "text": "little dee!",
+  "render": "little [[char LTRL]]d[[char NORM]]!"
+ },
+ {
+  "key": "en-US|little double you!",
+  "lang": "en-US",
+  "text": "little double you!",
+  "render": "little [[char LTRL]]w[[char NORM]]!"
+ },
+ {
+  "key": "en-US|little ee!",
+  "lang": "en-US",
+  "text": "little ee!",
+  "render": "little [[char LTRL]]e[[char NORM]]!"
+ },
+ {
+  "key": "en-US|little eff!",
+  "lang": "en-US",
+  "text": "little eff!",
+  "render": "little [[char LTRL]]f[[char NORM]]!"
+ },
+ {
+  "key": "en-US|little el!",
+  "lang": "en-US",
+  "text": "little el!",
+  "render": "little [[char LTRL]]l[[char NORM]]!"
+ },
+ {
+  "key": "en-US|little em!",
+  "lang": "en-US",
+  "text": "little em!",
+  "render": "little [[char LTRL]]m[[char NORM]]!"
+ },
+ {
+  "key": "en-US|little en!",
+  "lang": "en-US",
+  "text": "little en!",
+  "render": "little [[char LTRL]]n[[char NORM]]!"
+ },
+ {
+  "key": "en-US|little ess!",
+  "lang": "en-US",
+  "text": "little ess!",
+  "render": "little [[char LTRL]]s[[char NORM]]!"
+ },
+ {
+  "key": "en-US|little ex!",
+  "lang": "en-US",
+  "text": "little ex!",
+  "render": "little [[char LTRL]]x[[char NORM]]!"
+ },
+ {
+  "key": "en-US|little eye!",
+  "lang": "en-US",
+  "text": "little eye!",
+  "render": "little [[char LTRL]]i[[char NORM]]!"
+ },
+ {
+  "key": "en-US|little jay!",
+  "lang": "en-US",
+  "text": "little jay!",
+  "render": "little [[char LTRL]]j[[char NORM]]!"
+ },
+ {
+  "key": "en-US|little jee!",
+  "lang": "en-US",
+  "text": "little jee!",
+  "render": "little [[char LTRL]]g[[char NORM]]!"
+ },
+ {
+  "key": "en-US|little kay!",
+  "lang": "en-US",
+  "text": "little kay!",
+  "render": "little [[char LTRL]]k[[char NORM]]!"
+ },
+ {
+  "key": "en-US|little oh!",
+  "lang": "en-US",
+  "text": "little oh!",
+  "render": "little [[char LTRL]]o[[char NORM]]!"
+ },
+ {
+  "key": "en-US|little pee!",
+  "lang": "en-US",
+  "text": "little pee!",
+  "render": "little [[char LTRL]]p[[char NORM]]!"
+ },
+ {
+  "key": "en-US|little see!",
+  "lang": "en-US",
+  "text": "little see!",
+  "render": "little [[char LTRL]]c[[char NORM]]!"
+ },
+ {
+  "key": "en-US|little tee!",
+  "lang": "en-US",
+  "text": "little tee!",
+  "render": "little [[char LTRL]]t[[char NORM]]!"
+ },
+ {
+  "key": "en-US|little vee!",
+  "lang": "en-US",
+  "text": "little vee!",
+  "render": "little [[char LTRL]]v[[char NORM]]!"
+ },
+ {
+  "key": "en-US|little why!",
+  "lang": "en-US",
+  "text": "little why!",
+  "render": "little [[char LTRL]]y[[char NORM]]!"
+ },
+ {
+  "key": "en-US|little you!",
+  "lang": "en-US",
+  "text": "little you!",
+  "render": "little [[char LTRL]]u[[char NORM]]!"
+ },
+ {
+  "key": "en-US|little zee!",
+  "lang": "en-US",
+  "text": "little zee!",
+  "render": "little [[char LTRL]]z[[char NORM]]!"
+ },
+ {
+  "key": "en-US|look",
+  "lang": "en-US",
+  "text": "look",
+  "render": "look"
+ },
+ {
+  "key": "en-US|look!",
+  "lang": "en-US",
+  "text": "look!",
+  "render": "look!"
+ },
+ {
+  "key": "en-US|Magic rails! Now you can not fall off here.",
+  "lang": "en-US",
+  "text": "Magic rails! Now you can not fall off here.",
+  "render": "Magic rails! Now you can not fall off here."
+ },
+ {
+  "key": "en-US|me",
+  "lang": "en-US",
+  "text": "me",
+  "render": "me"
+ },
+ {
+  "key": "en-US|me!",
+  "lang": "en-US",
+  "text": "me!",
+  "render": "me!"
+ },
+ {
+  "key": "en-US|Minus Moon! Roll under the right answer!",
+  "lang": "en-US",
+  "text": "Minus Moon! Roll under the right answer!",
+  "render": "Minus Moon! Roll under the right answer!"
+ },
+ {
+  "key": "en-US|Minus Moon! Tap again to play.",
+  "lang": "en-US",
+  "text": "Minus Moon! Tap again to play.",
+  "render": "Minus Moon! Tap again to play."
+ },
+ {
+  "key": "en-US|mom",
+  "lang": "en-US",
+  "text": "mom",
+  "render": "mom"
+ },
+ {
+  "key": "en-US|mom!",
+  "lang": "en-US",
+  "text": "mom!",
+  "render": "mom!"
+ },
+ {
+  "key": "en-US|moon",
+  "lang": "en-US",
+  "text": "moon",
+  "render": "moon"
+ },
+ {
+  "key": "en-US|moon!",
+  "lang": "en-US",
+  "text": "moon!",
+  "render": "moon!"
+ },
+ {
+  "key": "en-US|my",
+  "lang": "en-US",
+  "text": "my",
+  "render": "my"
+ },
+ {
+  "key": "en-US|my!",
+  "lang": "en-US",
+  "text": "my!",
+  "render": "my!"
+ },
+ {
+  "key": "en-US|New record!",
+  "lang": "en-US",
+  "text": "New record!",
+  "render": "New record!"
+ },
+ {
+  "key": "en-US|nine",
+  "lang": "en-US",
+  "text": "nine",
+  "render": "nine"
+ },
+ {
+  "key": "en-US|nine minus five is four!",
+  "lang": "en-US",
+  "text": "nine minus five is four!",
+  "render": "nine minus five is four!"
+ },
+ {
+  "key": "en-US|nine minus five?",
+  "lang": "en-US",
+  "text": "nine minus five?",
+  "render": "nine minus five?"
+ },
+ {
+  "key": "en-US|nine minus four is five!",
+  "lang": "en-US",
+  "text": "nine minus four is five!",
+  "render": "nine minus four is five!"
+ },
+ {
+  "key": "en-US|nine minus four?",
+  "lang": "en-US",
+  "text": "nine minus four?",
+  "render": "nine minus four?"
+ },
+ {
+  "key": "en-US|nine minus one is eight!",
+  "lang": "en-US",
+  "text": "nine minus one is eight!",
+  "render": "nine minus one is eight!"
+ },
+ {
+  "key": "en-US|nine minus one?",
+  "lang": "en-US",
+  "text": "nine minus one?",
+  "render": "nine minus one?"
+ },
+ {
+  "key": "en-US|nine minus three is six!",
+  "lang": "en-US",
+  "text": "nine minus three is six!",
+  "render": "nine minus three is six!"
+ },
+ {
+  "key": "en-US|nine minus three?",
+  "lang": "en-US",
+  "text": "nine minus three?",
+  "render": "nine minus three?"
+ },
+ {
+  "key": "en-US|nine minus two is seven!",
+  "lang": "en-US",
+  "text": "nine minus two is seven!",
+  "render": "nine minus two is seven!"
+ },
+ {
+  "key": "en-US|nine minus two?",
+  "lang": "en-US",
+  "text": "nine minus two?",
+  "render": "nine minus two?"
+ },
+ {
+  "key": "en-US|nine!",
+  "lang": "en-US",
+  "text": "nine!",
+  "render": "nine!"
+ },
+ {
+  "key": "en-US|nineteen",
+  "lang": "en-US",
+  "text": "nineteen",
+  "render": "nineteen"
+ },
+ {
+  "key": "en-US|nineteen!",
+  "lang": "en-US",
+  "text": "nineteen!",
+  "render": "nineteen!"
+ },
+ {
+  "key": "en-US|no",
+  "lang": "en-US",
+  "text": "no",
+  "render": "no"
+ },
+ {
+  "key": "en-US|no!",
+  "lang": "en-US",
+  "text": "no!",
+  "render": "no!"
+ },
+ {
+  "key": "en-US|oh",
+  "lang": "en-US",
+  "text": "oh",
+  "render": "[[char LTRL]]o[[char NORM]]"
+ },
+ {
+  "key": "en-US|oh!",
+  "lang": "en-US",
+  "text": "oh!",
+  "render": "[[char LTRL]]o[[char NORM]]!"
+ },
+ {
+  "key": "en-US|one",
+  "lang": "en-US",
+  "text": "one",
+  "render": "one"
+ },
+ {
+  "key": "en-US|one plus five is six!",
+  "lang": "en-US",
+  "text": "one plus five is six!",
+  "render": "one plus five is six!"
+ },
+ {
+  "key": "en-US|one plus five?",
+  "lang": "en-US",
+  "text": "one plus five?",
+  "render": "one plus five?"
+ },
+ {
+  "key": "en-US|one plus four is five!",
+  "lang": "en-US",
+  "text": "one plus four is five!",
+  "render": "one plus four is five!"
+ },
+ {
+  "key": "en-US|one plus four?",
+  "lang": "en-US",
+  "text": "one plus four?",
+  "render": "one plus four?"
+ },
+ {
+  "key": "en-US|one plus one is two!",
+  "lang": "en-US",
+  "text": "one plus one is two!",
+  "render": "one plus one is two!"
+ },
+ {
+  "key": "en-US|one plus one?",
+  "lang": "en-US",
+  "text": "one plus one?",
+  "render": "one plus one?"
+ },
+ {
+  "key": "en-US|one plus three is four!",
+  "lang": "en-US",
+  "text": "one plus three is four!",
+  "render": "one plus three is four!"
+ },
+ {
+  "key": "en-US|one plus three?",
+  "lang": "en-US",
+  "text": "one plus three?",
+  "render": "one plus three?"
+ },
+ {
+  "key": "en-US|one plus two is three!",
+  "lang": "en-US",
+  "text": "one plus two is three!",
+  "render": "one plus two is three!"
+ },
+ {
+  "key": "en-US|one plus two?",
+  "lang": "en-US",
+  "text": "one plus two?",
+  "render": "one plus two?"
+ },
+ {
+  "key": "en-US|one!",
+  "lang": "en-US",
+  "text": "one!",
+  "render": "one!"
+ },
+ {
+  "key": "en-US|Oops! That was",
+  "lang": "en-US",
+  "text": "Oops! That was",
+  "render": "Oops! That was"
+ },
+ {
+  "key": "en-US|orange",
+  "lang": "en-US",
+  "text": "orange",
+  "render": "orange"
+ },
+ {
+  "key": "en-US|orange!",
+  "lang": "en-US",
+  "text": "orange!",
+  "render": "orange!"
+ },
+ {
+  "key": "en-US|oval",
+  "lang": "en-US",
+  "text": "oval",
+  "render": "oval"
+ },
+ {
+  "key": "en-US|oval!",
+  "lang": "en-US",
+  "text": "oval!",
+  "render": "oval!"
+ },
+ {
+  "key": "en-US|pee",
+  "lang": "en-US",
+  "text": "pee",
+  "render": "[[char LTRL]]p[[char NORM]]"
+ },
+ {
+  "key": "en-US|pee!",
+  "lang": "en-US",
+  "text": "pee!",
+  "render": "[[char LTRL]]p[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Perfect!",
+  "lang": "en-US",
+  "text": "Perfect!",
+  "render": "Perfect!"
+ },
+ {
+  "key": "en-US|Perfect! No mistakes!",
+  "lang": "en-US",
+  "text": "Perfect! No mistakes!",
+  "render": "Perfect! No mistakes!"
+ },
+ {
+  "key": "en-US|pink",
+  "lang": "en-US",
+  "text": "pink",
+  "render": "pink"
+ },
+ {
+  "key": "en-US|pink!",
+  "lang": "en-US",
+  "text": "pink!",
+  "render": "pink!"
+ },
+ {
+  "key": "en-US|play",
+  "lang": "en-US",
+  "text": "play",
+  "render": "play"
+ },
+ {
+  "key": "en-US|play!",
+  "lang": "en-US",
+  "text": "play!",
+  "render": "play!"
+ },
+ {
+  "key": "en-US|Plus Planet! Roll under the right answer!",
+  "lang": "en-US",
+  "text": "Plus Planet! Roll under the right answer!",
+  "render": "Plus Planet! Roll under the right answer!"
+ },
+ {
+  "key": "en-US|Plus Planet! Tap again to play.",
+  "lang": "en-US",
+  "text": "Plus Planet! Tap again to play.",
+  "render": "Plus Planet! Tap again to play."
+ },
+ {
+  "key": "en-US|purple",
+  "lang": "en-US",
+  "text": "purple",
+  "render": "purple"
+ },
+ {
+  "key": "en-US|purple!",
+  "lang": "en-US",
+  "text": "purple!",
+  "render": "purple!"
+ },
+ {
+  "key": "en-US|Rainbow Colors! Roll under the right answer!",
+  "lang": "en-US",
+  "text": "Rainbow Colors! Roll under the right answer!",
+  "render": "Rainbow Colors! Roll under the right answer!"
+ },
+ {
+  "key": "en-US|Rainbow Colors! Tap again to play.",
+  "lang": "en-US",
+  "text": "Rainbow Colors! Tap again to play.",
+  "render": "Rainbow Colors! Tap again to play."
+ },
+ {
+  "key": "en-US|rectangle",
+  "lang": "en-US",
+  "text": "rectangle",
+  "render": "rectangle"
+ },
+ {
+  "key": "en-US|rectangle!",
+  "lang": "en-US",
+  "text": "rectangle!",
+  "render": "rectangle!"
+ },
+ {
+  "key": "en-US|red",
+  "lang": "en-US",
+  "text": "red",
+  "render": "red"
+ },
+ {
+  "key": "en-US|red!",
+  "lang": "en-US",
+  "text": "red!",
+  "render": "red!"
+ },
+ {
+  "key": "en-US|run",
+  "lang": "en-US",
+  "text": "run",
+  "render": "run"
+ },
+ {
+  "key": "en-US|run!",
+  "lang": "en-US",
+  "text": "run!",
+  "render": "run!"
+ },
+ {
+  "key": "en-US|see",
+  "lang": "en-US",
+  "text": "see",
+  "render": "[[char LTRL]]c[[char NORM]]"
+ },
+ {
+  "key": "en-US|see!",
+  "lang": "en-US",
+  "text": "see!",
+  "render": "[[char LTRL]]c[[char NORM]]!"
+ },
+ {
+  "key": "en-US|seven",
+  "lang": "en-US",
+  "text": "seven",
+  "render": "seven"
+ },
+ {
+  "key": "en-US|seven minus five is two!",
+  "lang": "en-US",
+  "text": "seven minus five is two!",
+  "render": "seven minus five is two!"
+ },
+ {
+  "key": "en-US|seven minus five?",
+  "lang": "en-US",
+  "text": "seven minus five?",
+  "render": "seven minus five?"
+ },
+ {
+  "key": "en-US|seven minus four is three!",
+  "lang": "en-US",
+  "text": "seven minus four is three!",
+  "render": "seven minus four is three!"
+ },
+ {
+  "key": "en-US|seven minus four?",
+  "lang": "en-US",
+  "text": "seven minus four?",
+  "render": "seven minus four?"
+ },
+ {
+  "key": "en-US|seven minus one is six!",
+  "lang": "en-US",
+  "text": "seven minus one is six!",
+  "render": "seven minus one is six!"
+ },
+ {
+  "key": "en-US|seven minus one?",
+  "lang": "en-US",
+  "text": "seven minus one?",
+  "render": "seven minus one?"
+ },
+ {
+  "key": "en-US|seven minus three is four!",
+  "lang": "en-US",
+  "text": "seven minus three is four!",
+  "render": "seven minus three is four!"
+ },
+ {
+  "key": "en-US|seven minus three?",
+  "lang": "en-US",
+  "text": "seven minus three?",
+  "render": "seven minus three?"
+ },
+ {
+  "key": "en-US|seven minus two is five!",
+  "lang": "en-US",
+  "text": "seven minus two is five!",
+  "render": "seven minus two is five!"
+ },
+ {
+  "key": "en-US|seven minus two?",
+  "lang": "en-US",
+  "text": "seven minus two?",
+  "render": "seven minus two?"
+ },
+ {
+  "key": "en-US|seven!",
+  "lang": "en-US",
+  "text": "seven!",
+  "render": "seven!"
+ },
+ {
+  "key": "en-US|seventeen",
+  "lang": "en-US",
+  "text": "seventeen",
+  "render": "seventeen"
+ },
+ {
+  "key": "en-US|seventeen!",
+  "lang": "en-US",
+  "text": "seventeen!",
+  "render": "seventeen!"
+ },
+ {
+  "key": "en-US|Shape Sky! Roll under the right answer!",
+  "lang": "en-US",
+  "text": "Shape Sky! Roll under the right answer!",
+  "render": "Shape Sky! Roll under the right answer!"
+ },
+ {
+  "key": "en-US|Shape Sky! Tap again to play.",
+  "lang": "en-US",
+  "text": "Shape Sky! Tap again to play.",
+  "render": "Shape Sky! Tap again to play."
+ },
+ {
+  "key": "en-US|she",
+  "lang": "en-US",
+  "text": "she",
+  "render": "she"
+ },
+ {
+  "key": "en-US|she!",
+  "lang": "en-US",
+  "text": "she!",
+  "render": "she!"
+ },
+ {
+  "key": "en-US|six",
+  "lang": "en-US",
+  "text": "six",
+  "render": "six"
+ },
+ {
+  "key": "en-US|six minus five is one!",
+  "lang": "en-US",
+  "text": "six minus five is one!",
+  "render": "six minus five is one!"
+ },
+ {
+  "key": "en-US|six minus five?",
+  "lang": "en-US",
+  "text": "six minus five?",
+  "render": "six minus five?"
+ },
+ {
+  "key": "en-US|six minus four is two!",
+  "lang": "en-US",
+  "text": "six minus four is two!",
+  "render": "six minus four is two!"
+ },
+ {
+  "key": "en-US|six minus four?",
+  "lang": "en-US",
+  "text": "six minus four?",
+  "render": "six minus four?"
+ },
+ {
+  "key": "en-US|six minus one is five!",
+  "lang": "en-US",
+  "text": "six minus one is five!",
+  "render": "six minus one is five!"
+ },
+ {
+  "key": "en-US|six minus one?",
+  "lang": "en-US",
+  "text": "six minus one?",
+  "render": "six minus one?"
+ },
+ {
+  "key": "en-US|six minus three is three!",
+  "lang": "en-US",
+  "text": "six minus three is three!",
+  "render": "six minus three is three!"
+ },
+ {
+  "key": "en-US|six minus three?",
+  "lang": "en-US",
+  "text": "six minus three?",
+  "render": "six minus three?"
+ },
+ {
+  "key": "en-US|six minus two is four!",
+  "lang": "en-US",
+  "text": "six minus two is four!",
+  "render": "six minus two is four!"
+ },
+ {
+  "key": "en-US|six minus two?",
+  "lang": "en-US",
+  "text": "six minus two?",
+  "render": "six minus two?"
+ },
+ {
+  "key": "en-US|six!",
+  "lang": "en-US",
+  "text": "six!",
+  "render": "six!"
+ },
+ {
+  "key": "en-US|sixteen",
+  "lang": "en-US",
+  "text": "sixteen",
+  "render": "sixteen"
+ },
+ {
+  "key": "en-US|sixteen!",
+  "lang": "en-US",
+  "text": "sixteen!",
+  "render": "sixteen!"
+ },
+ {
+  "key": "en-US|square",
+  "lang": "en-US",
+  "text": "square",
+  "render": "square"
+ },
+ {
+  "key": "en-US|square!",
+  "lang": "en-US",
+  "text": "square!",
+  "render": "square!"
+ },
+ {
+  "key": "en-US|star",
+  "lang": "en-US",
+  "text": "star",
+  "render": "star"
+ },
+ {
+  "key": "en-US|star!",
+  "lang": "en-US",
+  "text": "star!",
+  "render": "star!"
+ },
+ {
+  "key": "en-US|Super ball!",
+  "lang": "en-US",
+  "text": "Super ball!",
+  "render": "Super ball!"
+ },
+ {
+  "key": "en-US|Super!",
+  "lang": "en-US",
+  "text": "Super!",
+  "render": "Super!"
+ },
+ {
+  "key": "en-US|tee",
+  "lang": "en-US",
+  "text": "tee",
+  "render": "[[char LTRL]]t[[char NORM]]"
+ },
+ {
+  "key": "en-US|tee!",
+  "lang": "en-US",
+  "text": "tee!",
+  "render": "[[char LTRL]]t[[char NORM]]!"
+ },
+ {
+  "key": "en-US|ten",
+  "lang": "en-US",
+  "text": "ten",
+  "render": "ten"
+ },
+ {
+  "key": "en-US|ten minus five is five!",
+  "lang": "en-US",
+  "text": "ten minus five is five!",
+  "render": "ten minus five is five!"
+ },
+ {
+  "key": "en-US|ten minus five?",
+  "lang": "en-US",
+  "text": "ten minus five?",
+  "render": "ten minus five?"
+ },
+ {
+  "key": "en-US|ten minus four is six!",
+  "lang": "en-US",
+  "text": "ten minus four is six!",
+  "render": "ten minus four is six!"
+ },
+ {
+  "key": "en-US|ten minus four?",
+  "lang": "en-US",
+  "text": "ten minus four?",
+  "render": "ten minus four?"
+ },
+ {
+  "key": "en-US|ten minus one is nine!",
+  "lang": "en-US",
+  "text": "ten minus one is nine!",
+  "render": "ten minus one is nine!"
+ },
+ {
+  "key": "en-US|ten minus one?",
+  "lang": "en-US",
+  "text": "ten minus one?",
+  "render": "ten minus one?"
+ },
+ {
+  "key": "en-US|ten minus three is seven!",
+  "lang": "en-US",
+  "text": "ten minus three is seven!",
+  "render": "ten minus three is seven!"
+ },
+ {
+  "key": "en-US|ten minus three?",
+  "lang": "en-US",
+  "text": "ten minus three?",
+  "render": "ten minus three?"
+ },
+ {
+  "key": "en-US|ten minus two is eight!",
+  "lang": "en-US",
+  "text": "ten minus two is eight!",
+  "render": "ten minus two is eight!"
+ },
+ {
+  "key": "en-US|ten minus two?",
+  "lang": "en-US",
+  "text": "ten minus two?",
+  "render": "ten minus two?"
+ },
+ {
+  "key": "en-US|ten!",
+  "lang": "en-US",
+  "text": "ten!",
+  "render": "ten!"
+ },
+ {
+  "key": "en-US|the",
+  "lang": "en-US",
+  "text": "the",
+  "render": "the"
+ },
+ {
+  "key": "en-US|the!",
+  "lang": "en-US",
+  "text": "the!",
+  "render": "the!"
+ },
+ {
+  "key": "en-US|thirteen",
+  "lang": "en-US",
+  "text": "thirteen",
+  "render": "thirteen"
+ },
+ {
+  "key": "en-US|thirteen!",
+  "lang": "en-US",
+  "text": "thirteen!",
+  "render": "thirteen!"
+ },
+ {
+  "key": "en-US|three",
+  "lang": "en-US",
+  "text": "three",
+  "render": "three"
+ },
+ {
+  "key": "en-US|three minus one is two!",
+  "lang": "en-US",
+  "text": "three minus one is two!",
+  "render": "three minus one is two!"
+ },
+ {
+  "key": "en-US|three minus one?",
+  "lang": "en-US",
+  "text": "three minus one?",
+  "render": "three minus one?"
+ },
+ {
+  "key": "en-US|three minus three is zero!",
+  "lang": "en-US",
+  "text": "three minus three is zero!",
+  "render": "three minus three is zero!"
+ },
+ {
+  "key": "en-US|three minus three?",
+  "lang": "en-US",
+  "text": "three minus three?",
+  "render": "three minus three?"
+ },
+ {
+  "key": "en-US|three minus two is one!",
+  "lang": "en-US",
+  "text": "three minus two is one!",
+  "render": "three minus two is one!"
+ },
+ {
+  "key": "en-US|three minus two?",
+  "lang": "en-US",
+  "text": "three minus two?",
+  "render": "three minus two?"
+ },
+ {
+  "key": "en-US|three plus five is eight!",
+  "lang": "en-US",
+  "text": "three plus five is eight!",
+  "render": "three plus five is eight!"
+ },
+ {
+  "key": "en-US|three plus five?",
+  "lang": "en-US",
+  "text": "three plus five?",
+  "render": "three plus five?"
+ },
+ {
+  "key": "en-US|three plus four is seven!",
+  "lang": "en-US",
+  "text": "three plus four is seven!",
+  "render": "three plus four is seven!"
+ },
+ {
+  "key": "en-US|three plus four?",
+  "lang": "en-US",
+  "text": "three plus four?",
+  "render": "three plus four?"
+ },
+ {
+  "key": "en-US|three plus one is four!",
+  "lang": "en-US",
+  "text": "three plus one is four!",
+  "render": "three plus one is four!"
+ },
+ {
+  "key": "en-US|three plus one?",
+  "lang": "en-US",
+  "text": "three plus one?",
+  "render": "three plus one?"
+ },
+ {
+  "key": "en-US|three plus three is six!",
+  "lang": "en-US",
+  "text": "three plus three is six!",
+  "render": "three plus three is six!"
+ },
+ {
+  "key": "en-US|three plus three?",
+  "lang": "en-US",
+  "text": "three plus three?",
+  "render": "three plus three?"
+ },
+ {
+  "key": "en-US|three plus two is five!",
+  "lang": "en-US",
+  "text": "three plus two is five!",
+  "render": "three plus two is five!"
+ },
+ {
+  "key": "en-US|three plus two?",
+  "lang": "en-US",
+  "text": "three plus two?",
+  "render": "three plus two?"
+ },
+ {
+  "key": "en-US|three!",
+  "lang": "en-US",
+  "text": "three!",
+  "render": "three!"
+ },
+ {
+  "key": "en-US|to",
+  "lang": "en-US",
+  "text": "to",
+  "render": "to"
+ },
+ {
+  "key": "en-US|to!",
+  "lang": "en-US",
+  "text": "to!",
+  "render": "to!"
+ },
+ {
+  "key": "en-US|triangle",
+  "lang": "en-US",
+  "text": "triangle",
+  "render": "triangle"
+ },
+ {
+  "key": "en-US|triangle!",
+  "lang": "en-US",
+  "text": "triangle!",
+  "render": "triangle!"
+ },
+ {
+  "key": "en-US|twelve",
+  "lang": "en-US",
+  "text": "twelve",
+  "render": "twelve"
+ },
+ {
+  "key": "en-US|twelve!",
+  "lang": "en-US",
+  "text": "twelve!",
+  "render": "twelve!"
+ },
+ {
+  "key": "en-US|twenty",
+  "lang": "en-US",
+  "text": "twenty",
+  "render": "twenty"
+ },
+ {
+  "key": "en-US|twenty!",
+  "lang": "en-US",
+  "text": "twenty!",
+  "render": "twenty!"
+ },
+ {
+  "key": "en-US|two",
+  "lang": "en-US",
+  "text": "two",
+  "render": "two"
+ },
+ {
+  "key": "en-US|two minus one is one!",
+  "lang": "en-US",
+  "text": "two minus one is one!",
+  "render": "two minus one is one!"
+ },
+ {
+  "key": "en-US|two minus one?",
+  "lang": "en-US",
+  "text": "two minus one?",
+  "render": "two minus one?"
+ },
+ {
+  "key": "en-US|two minus two is zero!",
+  "lang": "en-US",
+  "text": "two minus two is zero!",
+  "render": "two minus two is zero!"
+ },
+ {
+  "key": "en-US|two minus two?",
+  "lang": "en-US",
+  "text": "two minus two?",
+  "render": "two minus two?"
+ },
+ {
+  "key": "en-US|two plus five is seven!",
+  "lang": "en-US",
+  "text": "two plus five is seven!",
+  "render": "two plus five is seven!"
+ },
+ {
+  "key": "en-US|two plus five?",
+  "lang": "en-US",
+  "text": "two plus five?",
+  "render": "two plus five?"
+ },
+ {
+  "key": "en-US|two plus four is six!",
+  "lang": "en-US",
+  "text": "two plus four is six!",
+  "render": "two plus four is six!"
+ },
+ {
+  "key": "en-US|two plus four?",
+  "lang": "en-US",
+  "text": "two plus four?",
+  "render": "two plus four?"
+ },
+ {
+  "key": "en-US|two plus one is three!",
+  "lang": "en-US",
+  "text": "two plus one is three!",
+  "render": "two plus one is three!"
+ },
+ {
+  "key": "en-US|two plus one?",
+  "lang": "en-US",
+  "text": "two plus one?",
+  "render": "two plus one?"
+ },
+ {
+  "key": "en-US|two plus three is five!",
+  "lang": "en-US",
+  "text": "two plus three is five!",
+  "render": "two plus three is five!"
+ },
+ {
+  "key": "en-US|two plus three?",
+  "lang": "en-US",
+  "text": "two plus three?",
+  "render": "two plus three?"
+ },
+ {
+  "key": "en-US|two plus two is four!",
+  "lang": "en-US",
+  "text": "two plus two is four!",
+  "render": "two plus two is four!"
+ },
+ {
+  "key": "en-US|two plus two?",
+  "lang": "en-US",
+  "text": "two plus two?",
+  "render": "two plus two?"
+ },
+ {
+  "key": "en-US|two!",
+  "lang": "en-US",
+  "text": "two!",
+  "render": "two!"
+ },
+ {
+  "key": "en-US|up",
+  "lang": "en-US",
+  "text": "up",
+  "render": "up"
+ },
+ {
+  "key": "en-US|up!",
+  "lang": "en-US",
+  "text": "up!",
+  "render": "up!"
+ },
+ {
+  "key": "en-US|vee",
+  "lang": "en-US",
+  "text": "vee",
+  "render": "[[char LTRL]]v[[char NORM]]"
+ },
+ {
+  "key": "en-US|vee!",
+  "lang": "en-US",
+  "text": "vee!",
+  "render": "[[char LTRL]]v[[char NORM]]!"
+ },
+ {
+  "key": "en-US|we",
+  "lang": "en-US",
+  "text": "we",
+  "render": "we"
+ },
+ {
+  "key": "en-US|we!",
+  "lang": "en-US",
+  "text": "we!",
+  "render": "we!"
+ },
+ {
+  "key": "en-US|white",
+  "lang": "en-US",
+  "text": "white",
+  "render": "white"
+ },
+ {
+  "key": "en-US|white!",
+  "lang": "en-US",
+  "text": "white!",
+  "render": "white!"
+ },
+ {
+  "key": "en-US|Who's playing?",
+  "lang": "en-US",
+  "text": "Who's playing?",
+  "render": "Who's playing?"
+ },
+ {
+  "key": "en-US|why",
+  "lang": "en-US",
+  "text": "why",
+  "render": "[[char LTRL]]y[[char NORM]]"
+ },
+ {
+  "key": "en-US|why!",
+  "lang": "en-US",
+  "text": "why!",
+  "render": "[[char LTRL]]y[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Wow!",
+  "lang": "en-US",
+  "text": "Wow!",
+  "render": "Wow!"
+ },
+ {
+  "key": "en-US|yellow",
+  "lang": "en-US",
+  "text": "yellow",
+  "render": "yellow"
+ },
+ {
+  "key": "en-US|yes",
+  "lang": "en-US",
+  "text": "yes",
+  "render": "yes"
+ },
+ {
+  "key": "en-US|yes!",
+  "lang": "en-US",
+  "text": "yes!",
+  "render": "yes!"
+ },
+ {
+  "key": "en-US|Yes!",
+  "lang": "en-US",
+  "text": "Yes!",
+  "render": "Yes!"
+ },
+ {
+  "key": "en-US|you",
+  "lang": "en-US",
+  "text": "you",
+  "render": "[[char LTRL]]u[[char NORM]]"
+ },
+ {
+  "key": "en-US|You did it!",
+  "lang": "en-US",
+  "text": "You did it!",
+  "render": "You did it!"
+ },
+ {
+  "key": "en-US|You did them all! Roll to the finish!",
+  "lang": "en-US",
+  "text": "You did them all! Roll to the finish!",
+  "render": "You did them all! Roll to the finish!"
+ },
+ {
+  "key": "en-US|You got it!",
+  "lang": "en-US",
+  "text": "You got it!",
+  "render": "You got it!"
+ },
+ {
+  "key": "en-US|You unlocked a new ball!",
+  "lang": "en-US",
+  "text": "You unlocked a new ball!",
+  "render": "You unlocked a new ball!"
+ },
+ {
+  "key": "en-US|you!",
+  "lang": "en-US",
+  "text": "you!",
+  "render": "[[char LTRL]]u[[char NORM]]!"
+ },
+ {
+  "key": "en-US|Your best time ever!",
+  "lang": "en-US",
+  "text": "Your best time ever!",
+  "render": "Your best time ever!"
+ },
+ {
+  "key": "en-US|zee",
+  "lang": "en-US",
+  "text": "zee",
+  "render": "[[char LTRL]]z[[char NORM]]"
+ },
+ {
+  "key": "en-US|zee!",
+  "lang": "en-US",
+  "text": "zee!",
+  "render": "[[char LTRL]]z[[char NORM]]!"
+ },
+ {
+  "key": "en-US|zero",
+  "lang": "en-US",
+  "text": "zero",
+  "render": "zero"
+ },
+ {
+  "key": "en-US|中文 Numbers! Roll under the right answer!",
+  "lang": "en-US",
+  "text": "中文 Numbers! Roll under the right answer!",
+  "render": "Chinese Numbers! Roll under the right answer!"
+ },
+ {
+  "key": "en-US|中文 Numbers! Tap again to play.",
+  "lang": "en-US",
+  "text": "中文 Numbers! Tap again to play.",
+  "render": "Chinese Numbers! Tap again to play."
+ },
+ {
+  "key": "zh-TW|一",
+  "lang": "zh-TW",
+  "text": "一",
+  "render": "一"
+ },
+ {
+  "key": "zh-TW|七",
+  "lang": "zh-TW",
+  "text": "七",
+  "render": "七"
+ },
+ {
+  "key": "zh-TW|三",
+  "lang": "zh-TW",
+  "text": "三",
+  "render": "三"
+ },
+ {
+  "key": "zh-TW|九",
+  "lang": "zh-TW",
+  "text": "九",
+  "render": "九"
+ },
+ {
+  "key": "zh-TW|二",
+  "lang": "zh-TW",
+  "text": "二",
+  "render": "二"
+ },
+ {
+  "key": "zh-TW|五",
+  "lang": "zh-TW",
+  "text": "五",
+  "render": "五"
+ },
+ {
+  "key": "zh-TW|八",
+  "lang": "zh-TW",
+  "text": "八",
+  "render": "八"
+ },
+ {
+  "key": "zh-TW|六",
+  "lang": "zh-TW",
+  "text": "六",
+  "render": "六"
+ },
+ {
+  "key": "zh-TW|十",
+  "lang": "zh-TW",
+  "text": "十",
+  "render": "十"
+ },
+ {
+  "key": "zh-TW|四",
+  "lang": "zh-TW",
+  "text": "四",
+  "render": "四"
+ }
+]

@@ -775,10 +775,76 @@
     try { const u = new SpeechSynthesisUtterance(' '); u.volume = 0; window.speechSynthesis.speak(u); } catch (e) { /* the voice is optional */ }
   }
   ['touchend', 'click', 'keydown'].forEach(function (t) { document.addEventListener(t, primeVoice, { capture: true, passive: true }); });
+  // Recorded voice (tools/render-voice.sh): every fixed line is a clip in voice/voice.mp3, recorded once on a Mac
+  // (Zoe for English, Meijia for Taiwanese Mandarin), so letters sound the same on every device ("ay", never "eye")
+  // and play through the game's own sound, which the iPhone's silent switch does not mute. say() uses the clips
+  // when every part of a line has one, and the device's voice for anything else (a name someone typed).
+  const VOICE = { man: null, bank: null, buf: {}, srcs: [], token: 0, gain: null, played: [], tts: [] };
+  (function loadVoice() {
+    try {
+      fetch('voice/manifest.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(function (m) { VOICE.man = m; return fetch('voice/' + m.file); })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); })
+        .then(function (b) { VOICE.bank = b; replayWaiting(); }, function () { VOICE.failed = true; replayWaiting(); });
+    } catch (e) { VOICE.failed = true; }
+  })();
+  // A line asked for while the recordings are still downloading (the first seconds of a first visit) waits for
+  // them, up to 6 s, instead of being read by the device's voice; anything older than that is skipped.
+  function replayWaiting() {
+    const w = VOICE.waiting; VOICE.waiting = null;
+    if (w && Date.now() - w.at < 6000) say(w.parts);
+  }
+  function clipKey(p) { const k = (p.lang || 'en-US') + '|' + p.text; return VOICE.man && VOICE.man.clips[k] ? k : null; }
+  function decodeClip(key) {
+    if (VOICE.buf[key]) return VOICE.buf[key];
+    const at = VOICE.man.clips[key], bytes = VOICE.bank.slice(at[0], at[0] + at[1]);
+    VOICE.buf[key] = new Promise(function (ok, no) { const r = box.ctx.decodeAudioData(bytes, ok, no); if (r && r.then) r.then(ok, no); });
+    VOICE.buf[key].catch(function () { delete VOICE.buf[key]; });
+    return VOICE.buf[key];
+  }
+  function stopVoice() {
+    VOICE.token++;
+    VOICE.srcs.forEach(function (x) { try { x.stop(); } catch (e) { /* already ended */ } });
+    VOICE.srcs = [];
+  }
+  function playClips(keys, parts) {
+    const tok = ++VOICE.token;
+    Promise.all(keys.map(decodeClip)).then(function (bufs) {
+      if (tok !== VOICE.token || !box.ctx) return;
+      if (!VOICE.gain) { VOICE.gain = box.ctx.createGain(); VOICE.gain.gain.value = 1; VOICE.gain.connect(box.master || box.ctx.destination); }
+      let t = box.ctx.currentTime + 0.03, total = 0;
+      bufs.forEach(function (b) {
+        const src = box.ctx.createBufferSource(); src.buffer = b; src.connect(VOICE.gain); src.start(t);
+        VOICE.srcs.push(src); t += b.duration + 0.07; total += b.duration + 0.07;
+      });
+      VOICE.played.push(keys.join(' + ')); if (VOICE.played.length > 50) VOICE.played.shift();
+      box.duck(0.35, Math.min(5, total + 0.3));
+    }, function () { if (tok === VOICE.token) speakNow(parts); });
+  }
   let sayTimer = null;
   function say(parts) {
-    if (!S.voice || !box.sfxOn || !window.speechSynthesis) return;
+    if (!S.voice || !box.sfxOn) return;
     if (typeof parts === 'string') parts = [{ text: parts }];
+    stopVoice();
+    if (!VOICE.bank && !VOICE.failed) { VOICE.waiting = { parts: parts, at: Date.now() }; return; }
+    VOICE.waiting = null;
+    if (VOICE.bank && box.ctx) {
+      const keys = parts.map(clipKey);
+      if (keys.every(Boolean)) {
+        clearTimeout(sayTimer);
+        try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) { /* the voice is optional */ }
+        if (box.ctx.state === 'running') { playClips(keys, parts); return; }
+        // sound is still starting (first tap) or was paused (screen locked): give it up to 0.8 s, then the device's voice
+        const tok = VOICE.token;
+        let r = null; try { r = box.ctx.resume(); } catch (e) { /* older browsers */ }
+        Promise.race([r || Promise.resolve(), new Promise(function (ok) { setTimeout(ok, 800); })]).then(function () {
+          if (tok !== VOICE.token) return;
+          if (box.ctx.state === 'running') playClips(keys, parts); else if (window.speechSynthesis) speakNow(parts);
+        }, function () { if (tok === VOICE.token && window.speechSynthesis) speakNow(parts); });
+        return;
+      }
+    }
+    if (!window.speechSynthesis) return;
     const ss = window.speechSynthesis;
     clearTimeout(sayTimer);
     let busy = false;
@@ -787,6 +853,7 @@
     speakNow(parts);
   }
   function speakNow(parts) {
+    VOICE.tts.push(parts.map(function (p) { return p.text; }).join(' ')); if (VOICE.tts.length > 50) VOICE.tts.shift();
     try {
       let chars = 0;
       mergeParts(parts).forEach(function (p) {
@@ -1999,7 +2066,7 @@
     if (record && board.length > 1) words.push('New record!');
     else if (personalBest && mine.length) words.push('Your best time ever!');
     if (unlocked.length) words.push('You unlocked a new ball!');
-    say(words.join(' '));
+    say(words.map(function (w) { return { text: w }; }));
     $('w-medal').textContent = MEDAL[medal];
     $('w-title').textContent = course.title;
     $('w-time').textContent = fmtTime(entry.time);
@@ -2506,7 +2573,7 @@
   }
   function showMenu() {
     mode = 'menu'; music.stop(); clearInterval(countTimer); $('count').textContent = '';
-    clearTimeout(sayTimer); if (window.speechSynthesis) window.speechSynthesis.cancel();
+    clearTimeout(sayTimer); stopVoice(); if (window.speechSynthesis) window.speechSynthesis.cancel();
     $('hud').classList.add('hide'); $('win').classList.add('hide'); $('menu').classList.remove('hide');
     renderCourses(); renderMenuChips();
     flushSoon(0);
@@ -2522,7 +2589,7 @@
   $('b-sound').addEventListener('click', function () {
     box.unlock(); box.setSfx(!box.sfxOn);
     $('b-sound').textContent = box.sfxOn ? '🔊' : '🔇';
-    if (!box.sfxOn) { clearTimeout(sayTimer); if (window.speechSynthesis) window.speechSynthesis.cancel(); }
+    if (!box.sfxOn) { clearTimeout(sayTimer); stopVoice(); if (window.speechSynthesis) window.speechSynthesis.cancel(); }
   });
   document.addEventListener('visibilitychange', function () { if (box.ctx) { if (document.hidden) box.ctx.suspend(); else { const r = box.ctx.resume(); if (r && r.catch) r.catch(function () { /* the next tap resumes it */ }); } } });
 
@@ -2570,6 +2637,7 @@
 
   // a small window for tests (the lab's robot and tools/ scripts); harmless for players
   window.LearningBalls = {
+    voice: function () { return { loaded: !!VOICE.bank, clips: VOICE.man ? Object.keys(VOICE.man.clips).length : 0, played: VOICE.played.slice(), tts: VOICE.tts.slice() }; },
     state: function () {
       return { mode: mode, course: course && course.id, s: ball.s, u: ball.u, trackLen: T.n, chunks: chunks.length, vs: ball.vs,
         done: run ? run.done.length : 0, doneIds: run ? run.done.map(function (i) { return i.id; }) : [], itemIds: run ? run.items.map(function (i) { return i.id; }) : [], total: run ? run.total : 0, right: run ? run.right : 0, miss: run ? run.miss : 0,
